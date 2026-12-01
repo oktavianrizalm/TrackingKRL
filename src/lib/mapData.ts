@@ -131,6 +131,7 @@ export const realStationIds: Record<string, string> = {
     "serpong": "SRP",
     "cisauk": "CSK",
     "cicayur": "CC",
+    "jatake": "JTK",
     "parung panjang": "PRP",
     "parungpanjang": "PRP",
     "cilejit": "CJT",

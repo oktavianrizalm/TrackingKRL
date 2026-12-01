@@ -16930,1004 +16930,6 @@
     }
   },
   {
-    "id": "KA 301 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Merak",
-    "schedule": {
-      "RK": "05:10",
-      "CKY": "05:28",
-      "SG": "05:52",
-      "KRA": "06:04",
-      "CLG": "06:24",
-      "KEN": "06:35",
-      "MER": "06:55"
-    }
-  },
-  {
-    "id": "KA 303 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Merak",
-    "schedule": {
-      "RK": "07:35",
-      "CKY": "07:53",
-      "SG": "08:17",
-      "KRA": "08:29",
-      "CLG": "08:49",
-      "KEN": "09:00",
-      "MER": "09:20"
-    }
-  },
-  {
-    "id": "KA 305 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Merak",
-    "schedule": {
-      "RK": "09:50",
-      "CKY": "10:08",
-      "SG": "10:32",
-      "KRA": "10:44",
-      "CLG": "11:04",
-      "KEN": "11:15",
-      "MER": "11:35"
-    }
-  },
-  {
-    "id": "KA 307 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Merak",
-    "schedule": {
-      "RK": "12:10",
-      "CKY": "12:28",
-      "SG": "12:52",
-      "KRA": "13:04",
-      "CLG": "13:24",
-      "KEN": "13:35",
-      "MER": "13:55"
-    }
-  },
-  {
-    "id": "KA 309 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Merak",
-    "schedule": {
-      "RK": "14:20",
-      "CKY": "14:38",
-      "SG": "15:02",
-      "KRA": "15:14",
-      "CLG": "15:34",
-      "KEN": "15:45",
-      "MER": "16:05"
-    }
-  },
-  {
-    "id": "KA 311 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Merak",
-    "schedule": {
-      "RK": "16:45",
-      "CKY": "17:03",
-      "SG": "17:27",
-      "KRA": "17:39",
-      "CLG": "17:59",
-      "KEN": "18:10",
-      "MER": "18:30"
-    }
-  },
-  {
-    "id": "KA 313 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Merak",
-    "schedule": {
-      "RK": "19:00",
-      "CKY": "19:18",
-      "SG": "19:42",
-      "KRA": "19:54",
-      "CLG": "20:14",
-      "KEN": "20:25",
-      "MER": "20:45"
-    }
-  },
-  {
-    "id": "KA 315 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Merak",
-    "schedule": {
-      "RK": "21:15",
-      "CKY": "21:33",
-      "SG": "21:57",
-      "KRA": "22:09",
-      "CLG": "22:29",
-      "KEN": "22:40",
-      "MER": "23:00"
-    }
-  },
-  {
-    "id": "KA 302 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Rangkasbitung",
-    "schedule": {
-      "MER": "05:00",
-      "KEN": "05:20",
-      "CLG": "05:31",
-      "KRA": "05:51",
-      "SG": "06:03",
-      "CKY": "06:27",
-      "RK": "06:45"
-    }
-  },
-  {
-    "id": "KA 304 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Rangkasbitung",
-    "schedule": {
-      "MER": "07:20",
-      "KEN": "07:40",
-      "CLG": "07:51",
-      "KRA": "08:11",
-      "SG": "08:23",
-      "CKY": "08:47",
-      "RK": "09:05"
-    }
-  },
-  {
-    "id": "KA 306 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Rangkasbitung",
-    "schedule": {
-      "MER": "09:40",
-      "KEN": "10:00",
-      "CLG": "10:11",
-      "KRA": "10:31",
-      "SG": "10:43",
-      "CKY": "11:07",
-      "RK": "11:25"
-    }
-  },
-  {
-    "id": "KA 308 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Rangkasbitung",
-    "schedule": {
-      "MER": "12:00",
-      "KEN": "12:20",
-      "CLG": "12:31",
-      "KRA": "12:51",
-      "SG": "13:03",
-      "CKY": "13:27",
-      "RK": "13:45"
-    }
-  },
-  {
-    "id": "KA 310 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Rangkasbitung",
-    "schedule": {
-      "MER": "14:10",
-      "KEN": "14:30",
-      "CLG": "14:41",
-      "KRA": "15:01",
-      "SG": "15:13",
-      "CKY": "15:37",
-      "RK": "15:55"
-    }
-  },
-  {
-    "id": "KA 312 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Rangkasbitung",
-    "schedule": {
-      "MER": "16:30",
-      "KEN": "16:50",
-      "CLG": "17:01",
-      "KRA": "17:21",
-      "SG": "17:33",
-      "CKY": "17:57",
-      "RK": "18:15"
-    }
-  },
-  {
-    "id": "KA 314 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Rangkasbitung",
-    "schedule": {
-      "MER": "18:50",
-      "KEN": "19:10",
-      "CLG": "19:21",
-      "KRA": "19:41",
-      "SG": "19:53",
-      "CKY": "20:17",
-      "RK": "20:35"
-    }
-  },
-  {
-    "id": "KA 316 CL Merak",
-    "name": "Commuter Line Merak",
-    "line": "LOKAL",
-    "destination": "Rangkasbitung",
-    "schedule": {
-      "MER": "21:05",
-      "KEN": "21:25",
-      "CLG": "21:36",
-      "KRA": "21:56",
-      "SG": "22:08",
-      "CKY": "22:32",
-      "RK": "22:50"
-    }
-  },
-  {
-    "id": "KA 351 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Cicalengka",
-    "schedule": {
-      "PDL": "05:05",
-      "CMI": "05:19",
-      "BD": "05:33",
-      "KAC": "05:45",
-      "CCL": "06:08"
-    }
-  },
-  {
-    "id": "KA 353 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Cicalengka",
-    "schedule": {
-      "PDL": "06:15",
-      "CMI": "06:29",
-      "BD": "06:43",
-      "KAC": "06:55",
-      "CCL": "07:18"
-    }
-  },
-  {
-    "id": "KA 355 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Cicalengka",
-    "schedule": {
-      "PDL": "07:30",
-      "CMI": "07:44",
-      "BD": "07:58",
-      "KAC": "08:10",
-      "CCL": "08:33"
-    }
-  },
-  {
-    "id": "KA 357 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Cicalengka",
-    "schedule": {
-      "PDL": "08:50",
-      "CMI": "09:04",
-      "BD": "09:18",
-      "KAC": "09:30",
-      "CCL": "09:53"
-    }
-  },
-  {
-    "id": "KA 359 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Cicalengka",
-    "schedule": {
-      "PDL": "10:15",
-      "CMI": "10:29",
-      "BD": "10:43",
-      "KAC": "10:55",
-      "CCL": "11:18"
-    }
-  },
-  {
-    "id": "KA 361 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Cicalengka",
-    "schedule": {
-      "PDL": "11:45",
-      "CMI": "11:59",
-      "BD": "12:13",
-      "KAC": "12:25",
-      "CCL": "12:48"
-    }
-  },
-  {
-    "id": "KA 363 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Cicalengka",
-    "schedule": {
-      "PDL": "13:10",
-      "CMI": "13:24",
-      "BD": "13:38",
-      "KAC": "13:50",
-      "CCL": "14:13"
-    }
-  },
-  {
-    "id": "KA 365 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Cicalengka",
-    "schedule": {
-      "PDL": "14:40",
-      "CMI": "14:54",
-      "BD": "15:08",
-      "KAC": "15:20",
-      "CCL": "15:43"
-    }
-  },
-  {
-    "id": "KA 367 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Cicalengka",
-    "schedule": {
-      "PDL": "16:05",
-      "CMI": "16:19",
-      "BD": "16:33",
-      "KAC": "16:45",
-      "CCL": "17:08"
-    }
-  },
-  {
-    "id": "KA 369 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Cicalengka",
-    "schedule": {
-      "PDL": "17:35",
-      "CMI": "17:49",
-      "BD": "18:03",
-      "KAC": "18:15",
-      "CCL": "18:38"
-    }
-  },
-  {
-    "id": "KA 371 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Cicalengka",
-    "schedule": {
-      "PDL": "19:00",
-      "CMI": "19:14",
-      "BD": "19:28",
-      "KAC": "19:40",
-      "CCL": "20:03"
-    }
-  },
-  {
-    "id": "KA 373 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Cicalengka",
-    "schedule": {
-      "PDL": "20:30",
-      "CMI": "20:44",
-      "BD": "20:58",
-      "KAC": "21:10",
-      "CCL": "21:33"
-    }
-  },
-  {
-    "id": "KA 352 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Padalarang",
-    "schedule": {
-      "CCL": "05:10",
-      "KAC": "05:35",
-      "BD": "05:48",
-      "CMI": "06:00",
-      "PDL": "06:13"
-    }
-  },
-  {
-    "id": "KA 354 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Padalarang",
-    "schedule": {
-      "CCL": "06:25",
-      "KAC": "06:50",
-      "BD": "07:03",
-      "CMI": "07:15",
-      "PDL": "07:28"
-    }
-  },
-  {
-    "id": "KA 356 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Padalarang",
-    "schedule": {
-      "CCL": "07:45",
-      "KAC": "08:10",
-      "BD": "08:23",
-      "CMI": "08:35",
-      "PDL": "08:48"
-    }
-  },
-  {
-    "id": "KA 358 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Padalarang",
-    "schedule": {
-      "CCL": "09:10",
-      "KAC": "09:35",
-      "BD": "09:48",
-      "CMI": "10:00",
-      "PDL": "10:13"
-    }
-  },
-  {
-    "id": "KA 360 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Padalarang",
-    "schedule": {
-      "CCL": "10:35",
-      "KAC": "11:00",
-      "BD": "11:13",
-      "CMI": "11:25",
-      "PDL": "11:38"
-    }
-  },
-  {
-    "id": "KA 362 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Padalarang",
-    "schedule": {
-      "CCL": "12:05",
-      "KAC": "12:30",
-      "BD": "12:43",
-      "CMI": "12:55",
-      "PDL": "13:08"
-    }
-  },
-  {
-    "id": "KA 364 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Padalarang",
-    "schedule": {
-      "CCL": "13:35",
-      "KAC": "14:00",
-      "BD": "14:13",
-      "CMI": "14:25",
-      "PDL": "14:38"
-    }
-  },
-  {
-    "id": "KA 366 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Padalarang",
-    "schedule": {
-      "CCL": "15:00",
-      "KAC": "15:25",
-      "BD": "15:38",
-      "CMI": "15:50",
-      "PDL": "16:03"
-    }
-  },
-  {
-    "id": "KA 368 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Padalarang",
-    "schedule": {
-      "CCL": "16:25",
-      "KAC": "16:50",
-      "BD": "17:03",
-      "CMI": "17:15",
-      "PDL": "17:28"
-    }
-  },
-  {
-    "id": "KA 370 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Padalarang",
-    "schedule": {
-      "CCL": "17:55",
-      "KAC": "18:20",
-      "BD": "18:33",
-      "CMI": "18:45",
-      "PDL": "18:58"
-    }
-  },
-  {
-    "id": "KA 372 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Padalarang",
-    "schedule": {
-      "CCL": "19:20",
-      "KAC": "19:45",
-      "BD": "19:58",
-      "CMI": "20:10",
-      "PDL": "20:23"
-    }
-  },
-  {
-    "id": "KA 374 CL Bandung Raya",
-    "name": "Commuter Line Bandung Raya",
-    "line": "LOKAL",
-    "destination": "Padalarang",
-    "schedule": {
-      "CCL": "20:50",
-      "KAC": "21:15",
-      "BD": "21:28",
-      "CMI": "21:40",
-      "PDL": "21:53"
-    }
-  },
-  {
-    "id": "KA 651 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Palur",
-    "schedule": {
-      "YK": "05:30",
-      "LPN": "05:35",
-      "KT": "05:58",
-      "PWS": "06:22",
-      "SLO": "06:30",
-      "PL": "06:42"
-    }
-  },
-  {
-    "id": "KA 653 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Palur",
-    "schedule": {
-      "YK": "06:50",
-      "LPN": "06:55",
-      "KT": "07:18",
-      "PWS": "07:42",
-      "SLO": "07:50",
-      "PL": "08:02"
-    }
-  },
-  {
-    "id": "KA 655 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Palur",
-    "schedule": {
-      "YK": "08:15",
-      "LPN": "08:20",
-      "KT": "08:43",
-      "PWS": "09:07",
-      "SLO": "09:15",
-      "PL": "09:27"
-    }
-  },
-  {
-    "id": "KA 657 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Palur",
-    "schedule": {
-      "YK": "09:40",
-      "LPN": "09:45",
-      "KT": "10:08",
-      "PWS": "10:32",
-      "SLO": "10:40",
-      "PL": "10:52"
-    }
-  },
-  {
-    "id": "KA 659 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Palur",
-    "schedule": {
-      "YK": "11:05",
-      "LPN": "11:10",
-      "KT": "11:33",
-      "PWS": "11:57",
-      "SLO": "12:05",
-      "PL": "12:17"
-    }
-  },
-  {
-    "id": "KA 661 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Palur",
-    "schedule": {
-      "YK": "12:30",
-      "LPN": "12:35",
-      "KT": "12:58",
-      "PWS": "13:22",
-      "SLO": "13:30",
-      "PL": "13:42"
-    }
-  },
-  {
-    "id": "KA 663 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Palur",
-    "schedule": {
-      "YK": "13:55",
-      "LPN": "14:00",
-      "KT": "14:23",
-      "PWS": "14:47",
-      "SLO": "14:55",
-      "PL": "15:07"
-    }
-  },
-  {
-    "id": "KA 665 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Palur",
-    "schedule": {
-      "YK": "15:20",
-      "LPN": "15:25",
-      "KT": "15:48",
-      "PWS": "16:12",
-      "SLO": "16:20",
-      "PL": "16:32"
-    }
-  },
-  {
-    "id": "KA 667 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Palur",
-    "schedule": {
-      "YK": "16:45",
-      "LPN": "16:50",
-      "KT": "17:13",
-      "PWS": "17:37",
-      "SLO": "17:45",
-      "PL": "17:57"
-    }
-  },
-  {
-    "id": "KA 669 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Palur",
-    "schedule": {
-      "YK": "18:10",
-      "LPN": "18:15",
-      "KT": "18:38",
-      "PWS": "19:02",
-      "SLO": "19:10",
-      "PL": "19:22"
-    }
-  },
-  {
-    "id": "KA 671 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Palur",
-    "schedule": {
-      "YK": "19:35",
-      "LPN": "19:40",
-      "KT": "20:03",
-      "PWS": "20:27",
-      "SLO": "20:35",
-      "PL": "20:47"
-    }
-  },
-  {
-    "id": "KA 673 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Palur",
-    "schedule": {
-      "YK": "21:00",
-      "LPN": "21:05",
-      "KT": "21:28",
-      "PWS": "21:52",
-      "SLO": "22:00",
-      "PL": "22:12"
-    }
-  },
-  {
-    "id": "KA 652 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "PL": "05:35",
-      "SLO": "05:47",
-      "PWS": "05:55",
-      "KT": "06:19",
-      "LPN": "06:42",
-      "YK": "06:47"
-    }
-  },
-  {
-    "id": "KA 654 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "PL": "06:55",
-      "SLO": "07:07",
-      "PWS": "07:15",
-      "KT": "07:39",
-      "LPN": "08:02",
-      "YK": "08:07"
-    }
-  },
-  {
-    "id": "KA 656 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "PL": "08:20",
-      "SLO": "08:32",
-      "PWS": "08:40",
-      "KT": "09:04",
-      "LPN": "09:27",
-      "YK": "09:32"
-    }
-  },
-  {
-    "id": "KA 658 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "PL": "09:45",
-      "SLO": "09:57",
-      "PWS": "10:05",
-      "KT": "10:29",
-      "LPN": "10:52",
-      "YK": "10:57"
-    }
-  },
-  {
-    "id": "KA 660 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "PL": "11:10",
-      "SLO": "11:22",
-      "PWS": "11:30",
-      "KT": "11:54",
-      "LPN": "12:17",
-      "YK": "12:22"
-    }
-  },
-  {
-    "id": "KA 662 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "PL": "12:35",
-      "SLO": "12:47",
-      "PWS": "12:55",
-      "KT": "13:19",
-      "LPN": "13:42",
-      "YK": "13:47"
-    }
-  },
-  {
-    "id": "KA 664 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "PL": "14:00",
-      "SLO": "14:12",
-      "PWS": "14:20",
-      "KT": "14:44",
-      "LPN": "15:07",
-      "YK": "15:12"
-    }
-  },
-  {
-    "id": "KA 666 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "PL": "15:25",
-      "SLO": "15:37",
-      "PWS": "15:45",
-      "KT": "16:09",
-      "LPN": "16:32",
-      "YK": "16:37"
-    }
-  },
-  {
-    "id": "KA 668 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "PL": "16:50",
-      "SLO": "17:02",
-      "PWS": "17:10",
-      "KT": "17:34",
-      "LPN": "17:57",
-      "YK": "18:02"
-    }
-  },
-  {
-    "id": "KA 670 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "PL": "18:15",
-      "SLO": "18:27",
-      "PWS": "18:35",
-      "KT": "18:59",
-      "LPN": "19:22",
-      "YK": "19:27"
-    }
-  },
-  {
-    "id": "KA 672 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "PL": "19:40",
-      "SLO": "19:52",
-      "PWS": "20:00",
-      "KT": "20:24",
-      "LPN": "20:47",
-      "YK": "20:52"
-    }
-  },
-  {
-    "id": "KA 674 CL Yogyakarta",
-    "name": "Commuter Line Yogyakarta",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "PL": "21:05",
-      "SLO": "21:17",
-      "PWS": "21:25",
-      "KT": "21:49",
-      "LPN": "22:12",
-      "YK": "22:17"
-    }
-  },
-  {
-    "id": "KA 551 Prameks",
-    "name": "Prambanan Ekspres",
-    "line": "LOKAL",
-    "destination": "Kutoarjo",
-    "schedule": {
-      "YK": "06:37",
-      "WT": "07:05",
-      "KTA": "07:35"
-    }
-  },
-  {
-    "id": "KA 553 Prameks",
-    "name": "Prambanan Ekspres",
-    "line": "LOKAL",
-    "destination": "Kutoarjo",
-    "schedule": {
-      "YK": "09:05",
-      "WT": "09:33",
-      "KTA": "10:03"
-    }
-  },
-  {
-    "id": "KA 555 Prameks",
-    "name": "Prambanan Ekspres",
-    "line": "LOKAL",
-    "destination": "Kutoarjo",
-    "schedule": {
-      "YK": "11:45",
-      "WT": "12:13",
-      "KTA": "12:43"
-    }
-  },
-  {
-    "id": "KA 557 Prameks",
-    "name": "Prambanan Ekspres",
-    "line": "LOKAL",
-    "destination": "Kutoarjo",
-    "schedule": {
-      "YK": "14:55",
-      "WT": "15:23",
-      "KTA": "15:53"
-    }
-  },
-  {
-    "id": "KA 559 Prameks",
-    "name": "Prambanan Ekspres",
-    "line": "LOKAL",
-    "destination": "Kutoarjo",
-    "schedule": {
-      "YK": "17:50",
-      "WT": "18:18",
-      "KTA": "18:48"
-    }
-  },
-  {
-    "id": "KA 552 Prameks",
-    "name": "Prambanan Ekspres",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "KTA": "05:25",
-      "WT": "05:55",
-      "YK": "06:23"
-    }
-  },
-  {
-    "id": "KA 554 Prameks",
-    "name": "Prambanan Ekspres",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "KTA": "07:50",
-      "WT": "08:20",
-      "YK": "08:48"
-    }
-  },
-  {
-    "id": "KA 556 Prameks",
-    "name": "Prambanan Ekspres",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "KTA": "10:20",
-      "WT": "10:50",
-      "YK": "11:18"
-    }
-  },
-  {
-    "id": "KA 558 Prameks",
-    "name": "Prambanan Ekspres",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "KTA": "13:30",
-      "WT": "14:00",
-      "YK": "14:28"
-    }
-  },
-  {
-    "id": "KA 560 Prameks",
-    "name": "Prambanan Ekspres",
-    "line": "LOKAL",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "KTA": "16:25",
-      "WT": "16:55",
-      "YK": "17:23"
-    }
-  },
-  {
     "id": "KA 401 CL Dhoho",
     "name": "Commuter Line Dhoho",
     "line": "LOKAL",
@@ -18141,1314 +17143,6 @@
       "BG": "21:35",
       "SDA": "22:15",
       "SGU": "22:50"
-    }
-  },
-  {
-    "id": "KA 7101 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "05:00",
-      "BNC": "05:12",
-      "DU": "05:25",
-      "BPR": "05:42",
-      "BST": "05:54"
-    }
-  },
-  {
-    "id": "KA 7103 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "05:30",
-      "BNC": "05:42",
-      "DU": "05:55",
-      "BPR": "06:12",
-      "BST": "06:24"
-    }
-  },
-  {
-    "id": "KA 7105 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "06:00",
-      "BNC": "06:12",
-      "DU": "06:25",
-      "BPR": "06:42",
-      "BST": "06:54"
-    }
-  },
-  {
-    "id": "KA 7107 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "06:30",
-      "BNC": "06:42",
-      "DU": "06:55",
-      "BPR": "07:12",
-      "BST": "07:24"
-    }
-  },
-  {
-    "id": "KA 7109 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "07:00",
-      "BNC": "07:12",
-      "DU": "07:25",
-      "BPR": "07:42",
-      "BST": "07:54"
-    }
-  },
-  {
-    "id": "KA 7111 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "07:30",
-      "BNC": "07:42",
-      "DU": "07:55",
-      "BPR": "08:12",
-      "BST": "08:24"
-    }
-  },
-  {
-    "id": "KA 7113 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "08:00",
-      "BNC": "08:12",
-      "DU": "08:25",
-      "BPR": "08:42",
-      "BST": "08:54"
-    }
-  },
-  {
-    "id": "KA 7115 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "08:30",
-      "BNC": "08:42",
-      "DU": "08:55",
-      "BPR": "09:12",
-      "BST": "09:24"
-    }
-  },
-  {
-    "id": "KA 7117 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "09:00",
-      "BNC": "09:12",
-      "DU": "09:25",
-      "BPR": "09:42",
-      "BST": "09:54"
-    }
-  },
-  {
-    "id": "KA 7119 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "09:30",
-      "BNC": "09:42",
-      "DU": "09:55",
-      "BPR": "10:12",
-      "BST": "10:24"
-    }
-  },
-  {
-    "id": "KA 7121 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "10:00",
-      "BNC": "10:12",
-      "DU": "10:25",
-      "BPR": "10:42",
-      "BST": "10:54"
-    }
-  },
-  {
-    "id": "KA 7123 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "10:30",
-      "BNC": "10:42",
-      "DU": "10:55",
-      "BPR": "11:12",
-      "BST": "11:24"
-    }
-  },
-  {
-    "id": "KA 7125 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "11:00",
-      "BNC": "11:12",
-      "DU": "11:25",
-      "BPR": "11:42",
-      "BST": "11:54"
-    }
-  },
-  {
-    "id": "KA 7127 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "11:30",
-      "BNC": "11:42",
-      "DU": "11:55",
-      "BPR": "12:12",
-      "BST": "12:24"
-    }
-  },
-  {
-    "id": "KA 7129 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "12:00",
-      "BNC": "12:12",
-      "DU": "12:25",
-      "BPR": "12:42",
-      "BST": "12:54"
-    }
-  },
-  {
-    "id": "KA 7131 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "12:30",
-      "BNC": "12:42",
-      "DU": "12:55",
-      "BPR": "13:12",
-      "BST": "13:24"
-    }
-  },
-  {
-    "id": "KA 7133 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "13:00",
-      "BNC": "13:12",
-      "DU": "13:25",
-      "BPR": "13:42",
-      "BST": "13:54"
-    }
-  },
-  {
-    "id": "KA 7135 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "13:30",
-      "BNC": "13:42",
-      "DU": "13:55",
-      "BPR": "14:12",
-      "BST": "14:24"
-    }
-  },
-  {
-    "id": "KA 7137 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "14:00",
-      "BNC": "14:12",
-      "DU": "14:25",
-      "BPR": "14:42",
-      "BST": "14:54"
-    }
-  },
-  {
-    "id": "KA 7139 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "14:30",
-      "BNC": "14:42",
-      "DU": "14:55",
-      "BPR": "15:12",
-      "BST": "15:24"
-    }
-  },
-  {
-    "id": "KA 7141 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "15:00",
-      "BNC": "15:12",
-      "DU": "15:25",
-      "BPR": "15:42",
-      "BST": "15:54"
-    }
-  },
-  {
-    "id": "KA 7143 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "15:30",
-      "BNC": "15:42",
-      "DU": "15:55",
-      "BPR": "16:12",
-      "BST": "16:24"
-    }
-  },
-  {
-    "id": "KA 7145 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "16:00",
-      "BNC": "16:12",
-      "DU": "16:25",
-      "BPR": "16:42",
-      "BST": "16:54"
-    }
-  },
-  {
-    "id": "KA 7147 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "16:30",
-      "BNC": "16:42",
-      "DU": "16:55",
-      "BPR": "17:12",
-      "BST": "17:24"
-    }
-  },
-  {
-    "id": "KA 7149 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "17:00",
-      "BNC": "17:12",
-      "DU": "17:25",
-      "BPR": "17:42",
-      "BST": "17:54"
-    }
-  },
-  {
-    "id": "KA 7151 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "17:30",
-      "BNC": "17:42",
-      "DU": "17:55",
-      "BPR": "18:12",
-      "BST": "18:24"
-    }
-  },
-  {
-    "id": "KA 7153 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "18:00",
-      "BNC": "18:12",
-      "DU": "18:25",
-      "BPR": "18:42",
-      "BST": "18:54"
-    }
-  },
-  {
-    "id": "KA 7155 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "18:30",
-      "BNC": "18:42",
-      "DU": "18:55",
-      "BPR": "19:12",
-      "BST": "19:24"
-    }
-  },
-  {
-    "id": "KA 7157 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "19:00",
-      "BNC": "19:12",
-      "DU": "19:25",
-      "BPR": "19:42",
-      "BST": "19:54"
-    }
-  },
-  {
-    "id": "KA 7159 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "19:30",
-      "BNC": "19:42",
-      "DU": "19:55",
-      "BPR": "20:12",
-      "BST": "20:24"
-    }
-  },
-  {
-    "id": "KA 7161 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "20:00",
-      "BNC": "20:12",
-      "DU": "20:25",
-      "BPR": "20:42",
-      "BST": "20:54"
-    }
-  },
-  {
-    "id": "KA 7163 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "20:30",
-      "BNC": "20:42",
-      "DU": "20:55",
-      "BPR": "21:12",
-      "BST": "21:24"
-    }
-  },
-  {
-    "id": "KA 7165 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "21:00",
-      "BNC": "21:12",
-      "DU": "21:25",
-      "BPR": "21:42",
-      "BST": "21:54"
-    }
-  },
-  {
-    "id": "KA 7167 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Bandara Soekarno-Hatta",
-    "schedule": {
-      "MRI": "21:30",
-      "BNC": "21:42",
-      "DU": "21:55",
-      "BPR": "22:12",
-      "BST": "22:24"
-    }
-  },
-  {
-    "id": "KA 7102 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "06:15",
-      "BPR": "06:27",
-      "DU": "06:44",
-      "BNC": "06:57",
-      "MRI": "07:09"
-    }
-  },
-  {
-    "id": "KA 7104 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "06:45",
-      "BPR": "06:57",
-      "DU": "07:14",
-      "BNC": "07:27",
-      "MRI": "07:39"
-    }
-  },
-  {
-    "id": "KA 7106 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "07:15",
-      "BPR": "07:27",
-      "DU": "07:44",
-      "BNC": "07:57",
-      "MRI": "08:09"
-    }
-  },
-  {
-    "id": "KA 7108 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "07:45",
-      "BPR": "07:57",
-      "DU": "08:14",
-      "BNC": "08:27",
-      "MRI": "08:39"
-    }
-  },
-  {
-    "id": "KA 7110 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "08:15",
-      "BPR": "08:27",
-      "DU": "08:44",
-      "BNC": "08:57",
-      "MRI": "09:09"
-    }
-  },
-  {
-    "id": "KA 7112 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "08:45",
-      "BPR": "08:57",
-      "DU": "09:14",
-      "BNC": "09:27",
-      "MRI": "09:39"
-    }
-  },
-  {
-    "id": "KA 7114 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "09:15",
-      "BPR": "09:27",
-      "DU": "09:44",
-      "BNC": "09:57",
-      "MRI": "10:09"
-    }
-  },
-  {
-    "id": "KA 7116 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "09:45",
-      "BPR": "09:57",
-      "DU": "10:14",
-      "BNC": "10:27",
-      "MRI": "10:39"
-    }
-  },
-  {
-    "id": "KA 7118 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "10:15",
-      "BPR": "10:27",
-      "DU": "10:44",
-      "BNC": "10:57",
-      "MRI": "11:09"
-    }
-  },
-  {
-    "id": "KA 7120 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "10:45",
-      "BPR": "10:57",
-      "DU": "11:14",
-      "BNC": "11:27",
-      "MRI": "11:39"
-    }
-  },
-  {
-    "id": "KA 7122 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "11:15",
-      "BPR": "11:27",
-      "DU": "11:44",
-      "BNC": "11:57",
-      "MRI": "12:09"
-    }
-  },
-  {
-    "id": "KA 7124 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "11:45",
-      "BPR": "11:57",
-      "DU": "12:14",
-      "BNC": "12:27",
-      "MRI": "12:39"
-    }
-  },
-  {
-    "id": "KA 7126 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "12:15",
-      "BPR": "12:27",
-      "DU": "12:44",
-      "BNC": "12:57",
-      "MRI": "13:09"
-    }
-  },
-  {
-    "id": "KA 7128 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "12:45",
-      "BPR": "12:57",
-      "DU": "13:14",
-      "BNC": "13:27",
-      "MRI": "13:39"
-    }
-  },
-  {
-    "id": "KA 7130 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "13:15",
-      "BPR": "13:27",
-      "DU": "13:44",
-      "BNC": "13:57",
-      "MRI": "14:09"
-    }
-  },
-  {
-    "id": "KA 7132 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "13:45",
-      "BPR": "13:57",
-      "DU": "14:14",
-      "BNC": "14:27",
-      "MRI": "14:39"
-    }
-  },
-  {
-    "id": "KA 7134 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "14:15",
-      "BPR": "14:27",
-      "DU": "14:44",
-      "BNC": "14:57",
-      "MRI": "15:09"
-    }
-  },
-  {
-    "id": "KA 7136 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "14:45",
-      "BPR": "14:57",
-      "DU": "15:14",
-      "BNC": "15:27",
-      "MRI": "15:39"
-    }
-  },
-  {
-    "id": "KA 7138 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "15:15",
-      "BPR": "15:27",
-      "DU": "15:44",
-      "BNC": "15:57",
-      "MRI": "16:09"
-    }
-  },
-  {
-    "id": "KA 7140 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "15:45",
-      "BPR": "15:57",
-      "DU": "16:14",
-      "BNC": "16:27",
-      "MRI": "16:39"
-    }
-  },
-  {
-    "id": "KA 7142 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "16:15",
-      "BPR": "16:27",
-      "DU": "16:44",
-      "BNC": "16:57",
-      "MRI": "17:09"
-    }
-  },
-  {
-    "id": "KA 7144 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "16:45",
-      "BPR": "16:57",
-      "DU": "17:14",
-      "BNC": "17:27",
-      "MRI": "17:39"
-    }
-  },
-  {
-    "id": "KA 7146 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "17:15",
-      "BPR": "17:27",
-      "DU": "17:44",
-      "BNC": "17:57",
-      "MRI": "18:09"
-    }
-  },
-  {
-    "id": "KA 7148 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "17:45",
-      "BPR": "17:57",
-      "DU": "18:14",
-      "BNC": "18:27",
-      "MRI": "18:39"
-    }
-  },
-  {
-    "id": "KA 7150 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "18:15",
-      "BPR": "18:27",
-      "DU": "18:44",
-      "BNC": "18:57",
-      "MRI": "19:09"
-    }
-  },
-  {
-    "id": "KA 7152 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "18:45",
-      "BPR": "18:57",
-      "DU": "19:14",
-      "BNC": "19:27",
-      "MRI": "19:39"
-    }
-  },
-  {
-    "id": "KA 7154 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "19:15",
-      "BPR": "19:27",
-      "DU": "19:44",
-      "BNC": "19:57",
-      "MRI": "20:09"
-    }
-  },
-  {
-    "id": "KA 7156 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "19:45",
-      "BPR": "19:57",
-      "DU": "20:14",
-      "BNC": "20:27",
-      "MRI": "20:39"
-    }
-  },
-  {
-    "id": "KA 7158 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "20:15",
-      "BPR": "20:27",
-      "DU": "20:44",
-      "BNC": "20:57",
-      "MRI": "21:09"
-    }
-  },
-  {
-    "id": "KA 7160 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "20:45",
-      "BPR": "20:57",
-      "DU": "21:14",
-      "BNC": "21:27",
-      "MRI": "21:39"
-    }
-  },
-  {
-    "id": "KA 7162 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "21:15",
-      "BPR": "21:27",
-      "DU": "21:44",
-      "BNC": "21:57",
-      "MRI": "22:09"
-    }
-  },
-  {
-    "id": "KA 7164 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "21:45",
-      "BPR": "21:57",
-      "DU": "22:14",
-      "BNC": "22:27",
-      "MRI": "22:39"
-    }
-  },
-  {
-    "id": "KA 7166 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "22:15",
-      "BPR": "22:27",
-      "DU": "22:44",
-      "BNC": "22:57",
-      "MRI": "23:09"
-    }
-  },
-  {
-    "id": "KA 7168 Bandara Soetta",
-    "name": "KA Bandara Soekarno-Hatta",
-    "line": "BANDARA",
-    "destination": "Manggarai",
-    "schedule": {
-      "BST": "22:45",
-      "BPR": "22:57",
-      "DU": "23:14",
-      "BNC": "23:27",
-      "MRI": "23:39"
-    }
-  },
-  {
-    "id": "KA 7201 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "04:20",
-      "WT": "04:44",
-      "YIA": "04:59"
-    }
-  },
-  {
-    "id": "KA 7203 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "05:10",
-      "WT": "05:34",
-      "YIA": "05:49"
-    }
-  },
-  {
-    "id": "KA 7205 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "06:30",
-      "WT": "06:54",
-      "YIA": "07:09"
-    }
-  },
-  {
-    "id": "KA 7207 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "08:33",
-      "WT": "08:57",
-      "YIA": "09:12"
-    }
-  },
-  {
-    "id": "KA 7209 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "08:55",
-      "WT": "09:19",
-      "YIA": "09:34"
-    }
-  },
-  {
-    "id": "KA 7211 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "10:15",
-      "WT": "10:39",
-      "YIA": "10:54"
-    }
-  },
-  {
-    "id": "KA 7213 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "12:00",
-      "WT": "12:24",
-      "YIA": "12:39"
-    }
-  },
-  {
-    "id": "KA 7215 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "12:35",
-      "WT": "12:59",
-      "YIA": "13:14"
-    }
-  },
-  {
-    "id": "KA 7217 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "14:13",
-      "WT": "14:37",
-      "YIA": "14:52"
-    }
-  },
-  {
-    "id": "KA 7219 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "15:49",
-      "WT": "16:13",
-      "YIA": "16:28"
-    }
-  },
-  {
-    "id": "KA 7221 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "16:07",
-      "WT": "16:31",
-      "YIA": "16:46"
-    }
-  },
-  {
-    "id": "KA 7223 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "18:25",
-      "WT": "18:49",
-      "YIA": "19:04"
-    }
-  },
-  {
-    "id": "KA 7202 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "05:16",
-      "WT": "05:31",
-      "YK": "05:55"
-    }
-  },
-  {
-    "id": "KA 7204 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "06:20",
-      "WT": "06:35",
-      "YK": "06:59"
-    }
-  },
-  {
-    "id": "KA 7206 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "07:46",
-      "WT": "08:01",
-      "YK": "08:25"
-    }
-  },
-  {
-    "id": "KA 7208 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "09:53",
-      "WT": "10:08",
-      "YK": "10:32"
-    }
-  },
-  {
-    "id": "KA 7210 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "11:35",
-      "WT": "11:50",
-      "YK": "12:14"
-    }
-  },
-  {
-    "id": "KA 7212 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "13:25",
-      "WT": "13:40",
-      "YK": "14:04"
-    }
-  },
-  {
-    "id": "KA 7214 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "14:56",
-      "WT": "15:11",
-      "YK": "15:35"
-    }
-  },
-  {
-    "id": "KA 7216 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "15:20",
-      "WT": "15:35",
-      "YK": "15:59"
-    }
-  },
-  {
-    "id": "KA 7218 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "17:00",
-      "WT": "17:15",
-      "YK": "17:39"
-    }
-  },
-  {
-    "id": "KA 7220 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "17:34",
-      "WT": "17:49",
-      "YK": "18:13"
-    }
-  },
-  {
-    "id": "KA 7222 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "19:46",
-      "WT": "20:01",
-      "YK": "20:25"
-    }
-  },
-  {
-    "id": "KA 7224 Bandara YIA",
-    "name": "KA Bandara YIA",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "20:55",
-      "WT": "21:10",
-      "YK": "21:34"
-    }
-  },
-  {
-    "id": "KA 7251 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "05:00",
-      "YIA": "05:35"
-    }
-  },
-  {
-    "id": "KA 7253 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "07:20",
-      "YIA": "07:55"
-    }
-  },
-  {
-    "id": "KA 7255 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "09:30",
-      "YIA": "10:05"
-    }
-  },
-  {
-    "id": "KA 7257 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "11:00",
-      "YIA": "11:35"
-    }
-  },
-  {
-    "id": "KA 7259 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "13:40",
-      "YIA": "14:15"
-    }
-  },
-  {
-    "id": "KA 7261 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "16:40",
-      "YIA": "17:15"
-    }
-  },
-  {
-    "id": "KA 7263 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "18:00",
-      "YIA": "18:35"
-    }
-  },
-  {
-    "id": "KA 7265 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Bandara YIA",
-    "schedule": {
-      "YK": "20:15",
-      "YIA": "20:50"
-    }
-  },
-  {
-    "id": "KA 7252 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "05:55",
-      "YK": "06:30"
-    }
-  },
-  {
-    "id": "KA 7254 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "08:15",
-      "YK": "08:50"
-    }
-  },
-  {
-    "id": "KA 7256 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "10:25",
-      "YK": "11:00"
-    }
-  },
-  {
-    "id": "KA 7258 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "11:55",
-      "YK": "12:30"
-    }
-  },
-  {
-    "id": "KA 7260 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "14:35",
-      "YK": "15:10"
-    }
-  },
-  {
-    "id": "KA 7262 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "17:35",
-      "YK": "18:10"
-    }
-  },
-  {
-    "id": "KA 7264 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "18:55",
-      "YK": "19:30"
-    }
-  },
-  {
-    "id": "KA 7266 YIA Xpress",
-    "name": "KA Bandara YIA Xpress",
-    "line": "BANDARA",
-    "destination": "Yogyakarta",
-    "schedule": {
-      "YIA": "21:10",
-      "YK": "21:45"
     }
   },
   {
@@ -32644,6 +30338,3443 @@
       "LA": "20:39",
       "SCN": "20:54",
       "KTN": "21:10"
+    }
+  },
+  {
+    "id": "KA 809-810 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "BOO": "04:52",
+      "DPB": "05:22",
+      "MRI": "06:00",
+      "SUDB": "06:07",
+      "DU": "06:18",
+      "RW": "06:28",
+      "BPR": "06:35",
+      "BST": "06:46"
+    }
+  },
+  {
+    "id": "KA 801-802 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "05:00",
+      "SUDB": "05:07",
+      "DU": "05:18",
+      "RW": "05:28",
+      "BPR": "05:35",
+      "BST": "05:46"
+    }
+  },
+  {
+    "id": "KA 805F-806F Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "05:30",
+      "SUDB": "05:37",
+      "DU": "05:48",
+      "RW": "05:58",
+      "BPR": "06:05",
+      "BST": "06:16"
+    }
+  },
+  {
+    "id": "KA 813-814 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "06:30",
+      "SUDB": "06:37",
+      "DU": "06:48",
+      "RW": "06:58",
+      "BPR": "07:05",
+      "BST": "07:16"
+    }
+  },
+  {
+    "id": "KA 817-818 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "07:00",
+      "SUDB": "07:07",
+      "DU": "07:18",
+      "RW": "07:28",
+      "BPR": "07:35",
+      "BST": "07:46"
+    }
+  },
+  {
+    "id": "KA 821-822 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "07:30",
+      "SUDB": "07:37",
+      "DU": "07:48",
+      "RW": "07:58",
+      "BPR": "08:05",
+      "BST": "08:16"
+    }
+  },
+  {
+    "id": "KA 825-826 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "08:00",
+      "SUDB": "08:07",
+      "DU": "08:18",
+      "RW": "08:28",
+      "BPR": "08:35",
+      "BST": "08:46"
+    }
+  },
+  {
+    "id": "KA 829-830 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "08:30",
+      "SUDB": "08:37",
+      "DU": "08:48",
+      "RW": "08:58",
+      "BPR": "09:05",
+      "BST": "09:16"
+    }
+  },
+  {
+    "id": "KA 833-834 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "09:00",
+      "SUDB": "09:07",
+      "DU": "09:18",
+      "RW": "09:28",
+      "BPR": "09:35",
+      "BST": "09:46"
+    }
+  },
+  {
+    "id": "KA 841-842 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "BOO": "09:00",
+      "DPB": "09:29",
+      "MRI": "10:00",
+      "SUDB": "10:07",
+      "DU": "10:18",
+      "RW": "10:28",
+      "BPR": "10:35",
+      "BST": "10:46"
+    }
+  },
+  {
+    "id": "KA 837-838 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "09:30",
+      "SUDB": "09:37",
+      "DU": "09:48",
+      "RW": "09:58",
+      "BPR": "10:05",
+      "BST": "10:16"
+    }
+  },
+  {
+    "id": "KA 845-846 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "10:30",
+      "SUDB": "10:37",
+      "DU": "10:48",
+      "RW": "10:58",
+      "BPR": "11:05",
+      "BST": "11:16"
+    }
+  },
+  {
+    "id": "KA 849-850 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "11:00",
+      "SUDB": "11:07",
+      "DU": "11:18",
+      "RW": "11:28",
+      "BPR": "11:35",
+      "BST": "11:46"
+    }
+  },
+  {
+    "id": "KA 853-854 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "11:30",
+      "SUDB": "11:37",
+      "DU": "11:48",
+      "RW": "11:58",
+      "BPR": "12:05",
+      "BST": "12:16"
+    }
+  },
+  {
+    "id": "KA 857-858 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "12:00",
+      "SUDB": "12:07",
+      "DU": "12:18",
+      "RW": "12:28",
+      "BPR": "12:35",
+      "BST": "12:46"
+    }
+  },
+  {
+    "id": "KA 861-862 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "12:30",
+      "SUDB": "12:37",
+      "DU": "12:48",
+      "RW": "12:58",
+      "BPR": "13:05",
+      "BST": "13:16"
+    }
+  },
+  {
+    "id": "KA 865-866 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "13:00",
+      "SUDB": "13:07",
+      "DU": "13:18",
+      "RW": "13:28",
+      "BPR": "13:35",
+      "BST": "13:46"
+    }
+  },
+  {
+    "id": "KA 869-870 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "13:30",
+      "SUDB": "13:37",
+      "DU": "13:48",
+      "RW": "13:58",
+      "BPR": "14:05",
+      "BST": "14:16"
+    }
+  },
+  {
+    "id": "KA 873-874 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "14:00",
+      "SUDB": "14:07",
+      "DU": "14:18",
+      "RW": "14:28",
+      "BPR": "14:35",
+      "BST": "14:46"
+    }
+  },
+  {
+    "id": "KA 877-878 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "14:30",
+      "SUDB": "14:37",
+      "DU": "14:48",
+      "RW": "14:58",
+      "BPR": "15:05",
+      "BST": "15:16"
+    }
+  },
+  {
+    "id": "KA 881-882 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "15:00",
+      "SUDB": "15:07",
+      "DU": "15:18",
+      "RW": "15:28",
+      "BPR": "15:35",
+      "BST": "15:46"
+    }
+  },
+  {
+    "id": "KA 885-886 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "15:30",
+      "SUDB": "15:37",
+      "DU": "15:48",
+      "RW": "15:58",
+      "BPR": "16:05",
+      "BST": "16:16"
+    }
+  },
+  {
+    "id": "KA 889-890 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "16:00",
+      "SUDB": "16:07",
+      "DU": "16:18",
+      "RW": "16:28",
+      "BPR": "16:35",
+      "BST": "16:46"
+    }
+  },
+  {
+    "id": "KA 893-894 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "16:30",
+      "SUDB": "16:37",
+      "DU": "16:48",
+      "RW": "16:58",
+      "BPR": "17:05",
+      "BST": "17:16"
+    }
+  },
+  {
+    "id": "KA 897-898 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "17:00",
+      "SUDB": "17:07",
+      "DU": "17:18",
+      "RW": "17:28",
+      "BPR": "17:35",
+      "BST": "17:46"
+    }
+  },
+  {
+    "id": "KA 901-902 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "17:30",
+      "SUDB": "17:37",
+      "DU": "17:48",
+      "RW": "17:58",
+      "BPR": "18:05",
+      "BST": "18:16"
+    }
+  },
+  {
+    "id": "KA 905-906 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "18:00",
+      "SUDB": "18:07",
+      "DU": "18:18",
+      "RW": "18:28",
+      "BPR": "18:35",
+      "BST": "18:46"
+    }
+  },
+  {
+    "id": "KA 909-910 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "18:30",
+      "SUDB": "18:37",
+      "DU": "18:48",
+      "RW": "18:58",
+      "BPR": "19:05",
+      "BST": "19:16"
+    }
+  },
+  {
+    "id": "KA 913-914 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "19:00",
+      "SUDB": "19:07",
+      "DU": "19:18",
+      "RW": "19:28",
+      "BPR": "19:35",
+      "BST": "19:46"
+    }
+  },
+  {
+    "id": "KA 917-918 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "19:30",
+      "SUDB": "19:37",
+      "DU": "19:48",
+      "RW": "19:58",
+      "BPR": "20:05",
+      "BST": "20:16"
+    }
+  },
+  {
+    "id": "KA 929-930 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "BOO": "20:00",
+      "DPB": "20:30",
+      "MRI": "21:00",
+      "SUDB": "21:07",
+      "DU": "21:18",
+      "RW": "21:28",
+      "BPR": "21:35",
+      "BST": "21:46"
+    }
+  },
+  {
+    "id": "KA 921-922 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "20:00",
+      "SUDB": "20:07",
+      "DU": "20:18",
+      "RW": "20:28",
+      "BPR": "20:35",
+      "BST": "20:46"
+    }
+  },
+  {
+    "id": "KA 925F-926F Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "20:30",
+      "SUDB": "20:37",
+      "DU": "20:48",
+      "RW": "20:58",
+      "BPR": "21:05",
+      "BST": "21:16"
+    }
+  },
+  {
+    "id": "KA 933F-934F Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "21:30",
+      "SUDB": "21:37",
+      "DU": "21:48",
+      "RW": "21:58",
+      "BPR": "22:05",
+      "BST": "22:16"
+    }
+  },
+  {
+    "id": "KA 937-938 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bandara Soekarno-Hatta",
+    "schedule": {
+      "MRI": "22:00",
+      "SUDB": "22:07",
+      "DU": "22:18",
+      "RW": "22:28",
+      "BPR": "22:35",
+      "BST": "22:46"
+    }
+  },
+  {
+    "id": "KA 803-804 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "05:57",
+      "BPR": "06:09",
+      "RW": "06:16",
+      "DU": "06:28",
+      "SUDB": "06:37",
+      "MRI": "06:43"
+    }
+  },
+  {
+    "id": "KA 807F-808F Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "06:27",
+      "BPR": "06:39",
+      "RW": "06:46",
+      "DU": "06:58",
+      "SUDB": "07:07",
+      "MRI": "07:13"
+    }
+  },
+  {
+    "id": "KA 811-812 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bogor",
+    "schedule": {
+      "BST": "06:57",
+      "BPR": "07:09",
+      "RW": "07:16",
+      "DU": "07:28",
+      "SUDB": "07:37",
+      "MRI": "07:44",
+      "DPB": "08:13",
+      "BOO": "08:42"
+    }
+  },
+  {
+    "id": "KA 815-816 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "07:27",
+      "BPR": "07:39",
+      "RW": "07:46",
+      "DU": "07:58",
+      "SUDB": "08:07",
+      "MRI": "08:13"
+    }
+  },
+  {
+    "id": "KA 819-820 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "07:57",
+      "BPR": "08:09",
+      "RW": "08:16",
+      "DU": "08:28",
+      "SUDB": "08:37",
+      "MRI": "08:43"
+    }
+  },
+  {
+    "id": "KA 823-824 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "08:27",
+      "BPR": "08:39",
+      "RW": "08:46",
+      "DU": "08:58",
+      "SUDB": "09:07",
+      "MRI": "09:13"
+    }
+  },
+  {
+    "id": "KA 827-828 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "08:57",
+      "BPR": "09:09",
+      "RW": "09:16",
+      "DU": "09:28",
+      "SUDB": "09:37",
+      "MRI": "09:43"
+    }
+  },
+  {
+    "id": "KA 831-832 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "09:27",
+      "BPR": "09:39",
+      "RW": "09:46",
+      "DU": "09:58",
+      "SUDB": "10:07",
+      "MRI": "10:13"
+    }
+  },
+  {
+    "id": "KA 835-836 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "09:57",
+      "BPR": "10:09",
+      "RW": "10:16",
+      "DU": "10:28",
+      "SUDB": "10:37",
+      "MRI": "10:43"
+    }
+  },
+  {
+    "id": "KA 839-840 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "10:27",
+      "BPR": "10:39",
+      "RW": "10:46",
+      "DU": "10:58",
+      "SUDB": "11:07",
+      "MRI": "11:13"
+    }
+  },
+  {
+    "id": "KA 843-844 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "10:57",
+      "BPR": "11:09",
+      "RW": "11:16",
+      "DU": "11:28",
+      "SUDB": "11:37",
+      "MRI": "11:43"
+    }
+  },
+  {
+    "id": "KA 847-848 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "11:27",
+      "BPR": "11:39",
+      "RW": "11:46",
+      "DU": "11:58",
+      "SUDB": "12:07",
+      "MRI": "12:13"
+    }
+  },
+  {
+    "id": "KA 851-852 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "11:57",
+      "BPR": "12:09",
+      "RW": "12:16",
+      "DU": "12:28",
+      "SUDB": "12:37",
+      "MRI": "12:43"
+    }
+  },
+  {
+    "id": "KA 855-856 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "12:27",
+      "BPR": "12:39",
+      "RW": "12:46",
+      "DU": "12:58",
+      "SUDB": "13:07",
+      "MRI": "13:13"
+    }
+  },
+  {
+    "id": "KA 859-860 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "12:57",
+      "BPR": "13:09",
+      "RW": "13:16",
+      "DU": "13:28",
+      "SUDB": "13:37",
+      "MRI": "13:43"
+    }
+  },
+  {
+    "id": "KA 863-864 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "13:27",
+      "BPR": "13:39",
+      "RW": "13:46",
+      "DU": "13:58",
+      "SUDB": "14:07",
+      "MRI": "14:13"
+    }
+  },
+  {
+    "id": "KA 867-868 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "13:57",
+      "BPR": "14:09",
+      "RW": "14:16",
+      "DU": "14:28",
+      "SUDB": "14:37",
+      "MRI": "14:43"
+    }
+  },
+  {
+    "id": "KA 871-872 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "14:27",
+      "BPR": "14:39",
+      "RW": "14:46",
+      "DU": "14:58",
+      "SUDB": "15:07",
+      "MRI": "15:13"
+    }
+  },
+  {
+    "id": "KA 875-876 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "14:57",
+      "BPR": "15:09",
+      "RW": "15:16",
+      "DU": "15:28",
+      "SUDB": "15:37",
+      "MRI": "15:43"
+    }
+  },
+  {
+    "id": "KA 879-880 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "15:27",
+      "BPR": "15:39",
+      "RW": "15:46",
+      "DU": "15:58",
+      "SUDB": "16:07",
+      "MRI": "16:13"
+    }
+  },
+  {
+    "id": "KA 883-884 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "15:57",
+      "BPR": "16:09",
+      "RW": "16:16",
+      "DU": "16:28",
+      "SUDB": "16:37",
+      "MRI": "16:43"
+    }
+  },
+  {
+    "id": "KA 887-888 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "16:27",
+      "BPR": "16:39",
+      "RW": "16:46",
+      "DU": "16:58",
+      "SUDB": "17:07",
+      "MRI": "17:13"
+    }
+  },
+  {
+    "id": "KA 891-892 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "16:57",
+      "BPR": "17:09",
+      "RW": "17:16",
+      "DU": "17:28",
+      "SUDB": "17:37",
+      "MRI": "17:43"
+    }
+  },
+  {
+    "id": "KA 895-896 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "17:27",
+      "BPR": "17:39",
+      "RW": "17:46",
+      "DU": "17:58",
+      "SUDB": "18:07",
+      "MRI": "18:13"
+    }
+  },
+  {
+    "id": "KA 899-900 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bogor",
+    "schedule": {
+      "BST": "17:57",
+      "BPR": "18:09",
+      "RW": "18:16",
+      "DU": "18:28",
+      "SUDB": "18:38",
+      "MRI": "18:44",
+      "DPB": "19:16",
+      "BOO": "19:46"
+    }
+  },
+  {
+    "id": "KA 903-904 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "18:27",
+      "BPR": "18:39",
+      "RW": "18:46",
+      "DU": "18:58",
+      "SUDB": "19:07",
+      "MRI": "19:13"
+    }
+  },
+  {
+    "id": "KA 907-908 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "18:57",
+      "BPR": "19:09",
+      "RW": "19:16",
+      "DU": "19:28",
+      "SUDB": "19:37",
+      "MRI": "19:43"
+    }
+  },
+  {
+    "id": "KA 911-912 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "19:27",
+      "BPR": "19:39",
+      "RW": "19:46",
+      "DU": "19:58",
+      "SUDB": "20:07",
+      "MRI": "20:13"
+    }
+  },
+  {
+    "id": "KA 915-916 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Bogor",
+    "schedule": {
+      "BST": "19:57",
+      "BPR": "20:09",
+      "RW": "20:16",
+      "DU": "20:28",
+      "SUDB": "20:38",
+      "MRI": "20:44",
+      "DPB": "21:16",
+      "BOO": "21:45"
+    }
+  },
+  {
+    "id": "KA 919-920 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "20:27",
+      "BPR": "20:39",
+      "RW": "20:46",
+      "DU": "20:58",
+      "SUDB": "21:07",
+      "MRI": "21:13"
+    }
+  },
+  {
+    "id": "KA 923-924 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "20:57",
+      "BPR": "21:09",
+      "RW": "21:16",
+      "DU": "21:28",
+      "SUDB": "21:37",
+      "MRI": "21:43"
+    }
+  },
+  {
+    "id": "KA 927F-928F Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "21:27",
+      "BPR": "21:39",
+      "RW": "21:46",
+      "DU": "21:58",
+      "SUDB": "22:08",
+      "MRI": "22:13"
+    }
+  },
+  {
+    "id": "KA 931-932 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "21:57",
+      "BPR": "22:09",
+      "RW": "22:16",
+      "DU": "22:28",
+      "SUDB": "22:38",
+      "MRI": "22:43"
+    }
+  },
+  {
+    "id": "KA 935F-936F Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "22:27",
+      "BPR": "22:39",
+      "RW": "22:46",
+      "DU": "22:58",
+      "SUDB": "23:08",
+      "MRI": "23:13"
+    }
+  },
+  {
+    "id": "KA 939-940 Basoetta",
+    "name": "KA Bandara Soekarno-Hatta",
+    "line": "BANDARA",
+    "destination": "Manggarai",
+    "schedule": {
+      "BST": "22:57",
+      "BPR": "23:09",
+      "RW": "23:16",
+      "DU": "23:28",
+      "SUDB": "23:38",
+      "MRI": "23:43"
+    }
+  },
+  {
+    "id": "KA YIA-01",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "04:28",
+      "WT": "04:56",
+      "YIA": "05:09"
+    }
+  },
+  {
+    "id": "KA YIA-02",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "05:10",
+      "WT": "05:38",
+      "YIA": "05:51"
+    }
+  },
+  {
+    "id": "KA YIA-03",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "06:00",
+      "YIA": "06:37"
+    }
+  },
+  {
+    "id": "KA YIA-04",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "06:29",
+      "WT": "06:57",
+      "YIA": "07:10"
+    }
+  },
+  {
+    "id": "KA YIA-05",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "07:35",
+      "YIA": "08:12"
+    }
+  },
+  {
+    "id": "KA YIA-06",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "07:50",
+      "YIA": "08:27"
+    }
+  },
+  {
+    "id": "KA YIA-07",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "08:19",
+      "WT": "08:47",
+      "YIA": "09:00"
+    }
+  },
+  {
+    "id": "KA YIA-08",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "09:20",
+      "WT": "09:48",
+      "YIA": "10:01"
+    }
+  },
+  {
+    "id": "KA YIA-09",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "09:40",
+      "YIA": "10:17"
+    }
+  },
+  {
+    "id": "KA YIA-10",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "10:35",
+      "WT": "11:02",
+      "YIA": "11:16"
+    }
+  },
+  {
+    "id": "KA YIA-11",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "11:57",
+      "YIA": "12:34"
+    }
+  },
+  {
+    "id": "KA YIA-12",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "12:47",
+      "YIA": "13:24"
+    }
+  },
+  {
+    "id": "KA YIA-13",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "13:20",
+      "WT": "13:48",
+      "YIA": "14:01"
+    }
+  },
+  {
+    "id": "KA YIA-14",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "13:55",
+      "YIA": "14:32"
+    }
+  },
+  {
+    "id": "KA YIA-15",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "14:38",
+      "WT": "15:06",
+      "YIA": "15:19"
+    }
+  },
+  {
+    "id": "KA YIA-16",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "15:08",
+      "WT": "15:36",
+      "YIA": "15:49"
+    }
+  },
+  {
+    "id": "KA YIA-17",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "15:26",
+      "YIA": "16:03"
+    }
+  },
+  {
+    "id": "KA YIA-18",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "15:55",
+      "YIA": "16:32"
+    }
+  },
+  {
+    "id": "KA YIA-19",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "16:45",
+      "WT": "17:13",
+      "YIA": "17:26"
+    }
+  },
+  {
+    "id": "KA YIA-20",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "17:10",
+      "YIA": "17:47"
+    }
+  },
+  {
+    "id": "KA YIA-21",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "17:34",
+      "YIA": "18:11"
+    }
+  },
+  {
+    "id": "KA YIA-22",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "18:44",
+      "WT": "19:12",
+      "YIA": "19:25"
+    }
+  },
+  {
+    "id": "KA YIA-23",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "19:36",
+      "WT": "20:04",
+      "YIA": "20:17"
+    }
+  },
+  {
+    "id": "KA YIA-24",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "20:00",
+      "YIA": "20:37"
+    }
+  },
+  {
+    "id": "KA YIA-25",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Bandara YIA",
+    "schedule": {
+      "YK": "20:25",
+      "YIA": "21:02"
+    }
+  },
+  {
+    "id": "KA YIA-26",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "05:17",
+      "WT": "05:32",
+      "YK": "05:58"
+    }
+  },
+  {
+    "id": "KA YIA-27",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "06:04",
+      "WT": "06:19",
+      "YK": "06:45"
+    }
+  },
+  {
+    "id": "KA YIA-28",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "07:03",
+      "YK": "07:40"
+    }
+  },
+  {
+    "id": "KA YIA-29",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "07:19",
+      "WT": "07:34",
+      "YK": "08:00"
+    }
+  },
+  {
+    "id": "KA YIA-30",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "08:42",
+      "YK": "09:19"
+    }
+  },
+  {
+    "id": "KA YIA-31",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "09:08",
+      "YK": "09:45"
+    }
+  },
+  {
+    "id": "KA YIA-32",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "09:39",
+      "WT": "09:54",
+      "YK": "10:20"
+    }
+  },
+  {
+    "id": "KA YIA-33",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "10:35",
+      "YK": "11:12"
+    }
+  },
+  {
+    "id": "KA YIA-34",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "11:13",
+      "WT": "11:28",
+      "YK": "11:54"
+    }
+  },
+  {
+    "id": "KA YIA-35",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "11:41",
+      "WT": "11:56",
+      "YK": "12:22"
+    }
+  },
+  {
+    "id": "KA YIA-36",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "13:01",
+      "YK": "13:38"
+    }
+  },
+  {
+    "id": "KA YIA-37",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "13:47",
+      "YK": "14:24"
+    }
+  },
+  {
+    "id": "KA YIA-38",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "14:13",
+      "WT": "14:28",
+      "YK": "14:54"
+    }
+  },
+  {
+    "id": "KA YIA-39",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "14:53",
+      "YK": "15:30"
+    }
+  },
+  {
+    "id": "KA YIA-40",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "15:56",
+      "WT": "16:11",
+      "YK": "16:37"
+    }
+  },
+  {
+    "id": "KA YIA-41",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "16:16",
+      "YK": "16:53"
+    }
+  },
+  {
+    "id": "KA YIA-42",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "16:42",
+      "YK": "17:19"
+    }
+  },
+  {
+    "id": "KA YIA-43",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "17:15",
+      "WT": "17:30",
+      "YK": "17:56"
+    }
+  },
+  {
+    "id": "KA YIA-44",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "17:35",
+      "WT": "17:50",
+      "YK": "18:16"
+    }
+  },
+  {
+    "id": "KA YIA-45",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "18:26",
+      "YK": "19:03"
+    }
+  },
+  {
+    "id": "KA YIA-46",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "19:06",
+      "YK": "19:43"
+    }
+  },
+  {
+    "id": "KA YIA-47",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "19:56",
+      "WT": "20:11",
+      "YK": "20:37"
+    }
+  },
+  {
+    "id": "KA YIA-48",
+    "name": "KA Bandara YIA",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "20:27",
+      "WT": "20:42",
+      "YK": "21:08"
+    }
+  },
+  {
+    "id": "KA YIA-49",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "20:53",
+      "YK": "21:30"
+    }
+  },
+  {
+    "id": "KA YIA-50",
+    "name": "KA Bandara YIA Xpress",
+    "line": "BANDARA",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "YIA": "21:30",
+      "YK": "22:07"
+    }
+  },
+  {
+    "id": "KA 358 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Merak",
+    "schedule": {
+      "RK": "05:40",
+      "JBU": "05:51",
+      "CT": "05:59",
+      "CKL": "06:15",
+      "WLT": "06:27",
+      "SG": "06:38",
+      "KRA": "06:50",
+      "TOJB": "06:59",
+      "CLG": "07:10",
+      "KEN": "07:18",
+      "MER": "07:30"
+    }
+  },
+  {
+    "id": "KA 360 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Merak",
+    "schedule": {
+      "RK": "07:40",
+      "JBU": "07:51",
+      "CT": "07:59",
+      "CKL": "08:10",
+      "WLT": "08:22",
+      "SG": "08:33",
+      "KRA": "08:46",
+      "TOJB": "08:55",
+      "CLG": "09:06",
+      "KEN": "09:14",
+      "MER": "09:26"
+    }
+  },
+  {
+    "id": "KA 362 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Merak",
+    "schedule": {
+      "RK": "10:25",
+      "JBU": "10:36",
+      "CT": "10:44",
+      "CKL": "10:55",
+      "WLT": "11:12",
+      "SG": "11:23",
+      "KRA": "11:35",
+      "TOJB": "11:44",
+      "CLG": "11:55",
+      "KEN": "12:03",
+      "MER": "12:15"
+    }
+  },
+  {
+    "id": "KA 364 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Merak",
+    "schedule": {
+      "RK": "13:55",
+      "JBU": "14:06",
+      "CT": "14:19",
+      "CKL": "14:30",
+      "WLT": "14:42",
+      "SG": "14:53",
+      "KRA": "15:05",
+      "TOJB": "15:14",
+      "CLG": "15:25",
+      "KEN": "15:33",
+      "MER": "15:45"
+    }
+  },
+  {
+    "id": "KA 366 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Merak",
+    "schedule": {
+      "RK": "16:25",
+      "JBU": "16:36",
+      "CT": "16:44",
+      "CKL": "16:55",
+      "WLT": "17:06",
+      "SG": "17:18",
+      "KRA": "17:30",
+      "TOJB": "17:38",
+      "CLG": "17:49",
+      "KEN": "17:56",
+      "MER": "18:08"
+    }
+  },
+  {
+    "id": "KA 368 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Merak",
+    "schedule": {
+      "RK": "18:50",
+      "JBU": "19:01",
+      "CT": "19:09",
+      "CKL": "19:20",
+      "WLT": "19:31",
+      "SG": "19:43",
+      "KRA": "19:55",
+      "TOJB": "20:03",
+      "CLG": "20:14",
+      "KEN": "20:22",
+      "MER": "20:34"
+    }
+  },
+  {
+    "id": "KA 370 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Merak",
+    "schedule": {
+      "RK": "21:15",
+      "JBU": "21:27",
+      "CT": "21:35",
+      "CKL": "21:46",
+      "WLT": "21:58",
+      "SG": "22:15",
+      "KRA": "22:27",
+      "TOJB": "22:35",
+      "CLG": "22:46",
+      "KEN": "22:54",
+      "MER": "23:06"
+    }
+  },
+  {
+    "id": "KA 357 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Rangkasbitung",
+    "schedule": {
+      "MER": "05:00",
+      "KEN": "05:14",
+      "CLG": "05:21",
+      "TOJB": "05:32",
+      "KRA": "05:41",
+      "SG": "05:52",
+      "WLT": "06:03",
+      "CKL": "06:17",
+      "CT": "06:28",
+      "JBU": "06:37",
+      "RK": "06:47"
+    }
+  },
+  {
+    "id": "KA 359 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Rangkasbitung",
+    "schedule": {
+      "MER": "08:00",
+      "KEN": "08:14",
+      "CLG": "08:22",
+      "TOJB": "08:33",
+      "KRA": "08:47",
+      "SG": "08:59",
+      "WLT": "09:11",
+      "CKL": "09:23",
+      "CT": "09:34",
+      "JBU": "09:42",
+      "RK": "09:52"
+    }
+  },
+  {
+    "id": "KA 361 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Rangkasbitung",
+    "schedule": {
+      "MER": "10:05",
+      "KEN": "10:19",
+      "CLG": "10:27",
+      "TOJB": "10:38",
+      "KRA": "10:47",
+      "SG": "10:59",
+      "WLT": "11:11",
+      "CKL": "11:23",
+      "CT": "11:34",
+      "JBU": "11:42",
+      "RK": "11:52"
+    }
+  },
+  {
+    "id": "KA 363 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Rangkasbitung",
+    "schedule": {
+      "MER": "12:50",
+      "KEN": "13:04",
+      "CLG": "13:12",
+      "TOJB": "13:23",
+      "KRA": "13:32",
+      "SG": "13:44",
+      "WLT": "13:55",
+      "CKL": "14:07",
+      "CT": "14:18",
+      "JBU": "14:26",
+      "RK": "14:35"
+    }
+  },
+  {
+    "id": "KA 365 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Rangkasbitung",
+    "schedule": {
+      "MER": "16:20",
+      "KEN": "16:34",
+      "CLG": "16:42",
+      "TOJB": "16:53",
+      "KRA": "17:02",
+      "SG": "17:19",
+      "WLT": "17:31",
+      "CKL": "17:43",
+      "CT": "17:54",
+      "JBU": "18:02",
+      "RK": "18:11"
+    }
+  },
+  {
+    "id": "KA 367 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Rangkasbitung",
+    "schedule": {
+      "MER": "18:45",
+      "KEN": "18:59",
+      "CLG": "19:07",
+      "TOJB": "19:18",
+      "KRA": "19:27",
+      "SG": "19:44",
+      "WLT": "19:56",
+      "CKL": "20:08",
+      "CT": "20:19",
+      "JBU": "20:27",
+      "RK": "20:36"
+    }
+  },
+  {
+    "id": "KA 369 Commuter Line Merak",
+    "name": "Commuter Line Merak",
+    "line": "LOKAL",
+    "destination": "Rangkasbitung",
+    "schedule": {
+      "MER": "21:20",
+      "KEN": "21:34",
+      "CLG": "21:42",
+      "TOJB": "21:53",
+      "KRA": "22:02",
+      "SG": "22:14",
+      "WLT": "22:26",
+      "CKL": "22:38",
+      "CT": "22:49",
+      "JBU": "22:57",
+      "RK": "23:06"
+    }
+  },
+  {
+    "id": "KA 701 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "05:10",
+      "SK": "05:16",
+      "SLO": "05:23",
+      "PWS": "05:28",
+      "GW": "05:36",
+      "DL": "05:42",
+      "CE": "05:49",
+      "KT": "05:58",
+      "SWT": "06:05",
+      "BBN": "06:11",
+      "MGW": "06:20",
+      "LPN": "06:29",
+      "YK": "06:33"
+    }
+  },
+  {
+    "id": "KA 711 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "06:10",
+      "SK": "06:17",
+      "SLO": "06:25",
+      "PWS": "06:30",
+      "GW": "06:37",
+      "DL": "06:44",
+      "CE": "06:51",
+      "KT": "07:00",
+      "SWT": "07:07",
+      "BBN": "07:13",
+      "MGW": "07:22",
+      "LPN": "07:29",
+      "YK": "07:33"
+    }
+  },
+  {
+    "id": "KA 721 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "07:05",
+      "SK": "07:11",
+      "SLO": "07:17",
+      "PWS": "07:22",
+      "GW": "07:29",
+      "DL": "07:36",
+      "CE": "07:43",
+      "KT": "07:52",
+      "SWT": "07:59",
+      "BBN": "08:05",
+      "MGW": "08:14",
+      "LPN": "08:22",
+      "YK": "08:26"
+    }
+  },
+  {
+    "id": "KA 703 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "08:25",
+      "SK": "08:31",
+      "SLO": "08:38",
+      "PWS": "08:43",
+      "GW": "08:50",
+      "DL": "08:57",
+      "CE": "09:04",
+      "KT": "09:13",
+      "SWT": "09:32",
+      "BBN": "09:39",
+      "MGW": "09:47",
+      "LPN": "09:54",
+      "YK": "09:57"
+    }
+  },
+  {
+    "id": "KA 713 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "10:45",
+      "SK": "10:51",
+      "SLO": "10:57",
+      "PWS": "11:02",
+      "GW": "11:09",
+      "DL": "11:16",
+      "CE": "11:23",
+      "KT": "11:32",
+      "SWT": "11:39",
+      "BBN": "11:45",
+      "MGW": "11:53",
+      "LPN": "12:00",
+      "YK": "12:04"
+    }
+  },
+  {
+    "id": "KA 705 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "12:15",
+      "SK": "12:21",
+      "SLO": "12:27",
+      "PWS": "12:33",
+      "GW": "12:40",
+      "DL": "12:47",
+      "CE": "12:55",
+      "KT": "13:05",
+      "SWT": "13:12",
+      "BBN": "13:19",
+      "MGW": "13:28",
+      "LPN": "13:38",
+      "YK": "13:42"
+    }
+  },
+  {
+    "id": "KA 715 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "13:45",
+      "SK": "13:51",
+      "SLO": "13:57",
+      "PWS": "14:02",
+      "GW": "14:09",
+      "DL": "14:15",
+      "CE": "14:22",
+      "KT": "14:31",
+      "SWT": "14:38",
+      "BBN": "15:00",
+      "MGW": "15:10",
+      "LPN": "15:18",
+      "YK": "15:22"
+    }
+  },
+  {
+    "id": "KA 707 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "15:28",
+      "SK": "15:34",
+      "SLO": "15:40",
+      "PWS": "15:45",
+      "GW": "15:52",
+      "DL": "15:59",
+      "CE": "16:06",
+      "KT": "16:15",
+      "SWT": "16:22",
+      "BBN": "16:28",
+      "MGW": "16:37",
+      "LPN": "16:45",
+      "YK": "16:49"
+    }
+  },
+  {
+    "id": "KA 725 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "16:28",
+      "SK": "16:34",
+      "SLO": "16:40",
+      "PWS": "16:45",
+      "GW": "16:52",
+      "DL": "16:59",
+      "CE": "17:06",
+      "KT": "17:15",
+      "SWT": "17:22",
+      "BBN": "17:29",
+      "MGW": "17:38",
+      "LPN": "17:45",
+      "YK": "17:49"
+    }
+  },
+  {
+    "id": "KA 717 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "17:10",
+      "SK": "17:16",
+      "SLO": "17:22",
+      "PWS": "17:27",
+      "GW": "17:34",
+      "DL": "17:41",
+      "CE": "17:48",
+      "KT": "17:57",
+      "SWT": "18:04",
+      "BBN": "18:11",
+      "MGW": "18:19",
+      "LPN": "18:29",
+      "YK": "18:33"
+    }
+  },
+  {
+    "id": "KA 735 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "18:35",
+      "SK": "18:41",
+      "SLO": "18:48",
+      "PWS": "18:53",
+      "GW": "19:00",
+      "DL": "19:07",
+      "CE": "19:14",
+      "KT": "19:23",
+      "SWT": "19:30",
+      "BBN": "19:37",
+      "MGW": "19:46",
+      "LPN": "19:54",
+      "YK": "19:58"
+    }
+  },
+  {
+    "id": "KA 709 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "19:50",
+      "SK": "19:56",
+      "SLO": "20:02",
+      "PWS": "20:07",
+      "GW": "20:14",
+      "DL": "20:21",
+      "CE": "20:28",
+      "KT": "20:37",
+      "SWT": "20:44",
+      "BBN": "21:03",
+      "MGW": "21:12",
+      "LPN": "21:20",
+      "YK": "21:23"
+    }
+  },
+  {
+    "id": "KA 727 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "21:10",
+      "SK": "21:16",
+      "SLO": "21:22",
+      "PWS": "21:27",
+      "GW": "21:34",
+      "DL": "21:41",
+      "CE": "21:48",
+      "KT": "21:57",
+      "SWT": "22:04",
+      "BBN": "22:10",
+      "MGW": "22:28",
+      "LPN": "22:36",
+      "YK": "22:40"
+    }
+  },
+  {
+    "id": "KA 720 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "04:55",
+      "SK": "05:00",
+      "SLO": "05:07",
+      "PWS": "05:16",
+      "GW": "05:22",
+      "DL": "05:29",
+      "CE": "05:38",
+      "KT": "05:45",
+      "SWT": "05:52",
+      "BBN": "05:59",
+      "MGW": "06:05",
+      "LPN": "06:11",
+      "YK": "06:17"
+    }
+  },
+  {
+    "id": "KA 730 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "06:00",
+      "SK": "06:05",
+      "SLO": "06:12",
+      "PWS": "06:21",
+      "GW": "06:27",
+      "DL": "06:34",
+      "CE": "06:43",
+      "KT": "06:50",
+      "SWT": "06:57",
+      "BBN": "07:04",
+      "MGW": "07:10",
+      "LPN": "07:15",
+      "YK": "07:20"
+    }
+  },
+  {
+    "id": "KA 702 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "06:55",
+      "SK": "07:00",
+      "SLO": "07:07",
+      "PWS": "07:16",
+      "GW": "07:22",
+      "DL": "07:29",
+      "CE": "07:38",
+      "KT": "07:45",
+      "SWT": "07:51",
+      "BBN": "07:58",
+      "MGW": "08:04",
+      "LPN": "08:09",
+      "YK": "08:15"
+    }
+  },
+  {
+    "id": "KA 712 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "07:54",
+      "SK": "07:59",
+      "SLO": "08:06",
+      "PWS": "08:15",
+      "GW": "08:21",
+      "DL": "08:28",
+      "CE": "08:37",
+      "KT": "08:44",
+      "SWT": "08:51",
+      "BBN": "08:58",
+      "MGW": "09:04",
+      "LPN": "09:10",
+      "YK": "09:16"
+    }
+  },
+  {
+    "id": "KA 722 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "08:39",
+      "SK": "08:44",
+      "SLO": "08:51",
+      "PWS": "09:00",
+      "GW": "09:06",
+      "DL": "09:13",
+      "CE": "09:22",
+      "KT": "09:29",
+      "SWT": "09:36",
+      "BBN": "09:43",
+      "MGW": "09:49",
+      "LPN": "09:55",
+      "YK": "10:01"
+    }
+  },
+  {
+    "id": "KA 704 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "10:07",
+      "SK": "10:12",
+      "SLO": "10:19",
+      "PWS": "10:28",
+      "GW": "10:34",
+      "DL": "10:41",
+      "CE": "10:50",
+      "KT": "10:57",
+      "SWT": "11:04",
+      "BBN": "11:11",
+      "MGW": "11:18",
+      "LPN": "11:23",
+      "YK": "11:29"
+    }
+  },
+  {
+    "id": "KA 714 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "12:14",
+      "SK": "12:19",
+      "SLO": "12:26",
+      "PWS": "12:35",
+      "GW": "12:41",
+      "DL": "12:48",
+      "CE": "12:57",
+      "KT": "13:04",
+      "SWT": "13:11",
+      "BBN": "13:18",
+      "MGW": "13:24",
+      "LPN": "13:29",
+      "YK": "13:35"
+    }
+  },
+  {
+    "id": "KA 706 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "13:57",
+      "SK": "14:02",
+      "SLO": "14:09",
+      "PWS": "14:18",
+      "GW": "14:24",
+      "DL": "14:31",
+      "CE": "14:40",
+      "KT": "14:47",
+      "SWT": "14:54",
+      "BBN": "15:01",
+      "MGW": "15:08",
+      "LPN": "15:13",
+      "YK": "15:19"
+    }
+  },
+  {
+    "id": "KA 716 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "15:35",
+      "SK": "15:40",
+      "SLO": "15:47",
+      "PWS": "15:56",
+      "GW": "16:02",
+      "DL": "16:09",
+      "CE": "16:18",
+      "KT": "16:25",
+      "SWT": "16:32",
+      "BBN": "16:39",
+      "MGW": "16:46",
+      "LPN": "16:51",
+      "YK": "16:57"
+    }
+  },
+  {
+    "id": "KA 708 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "17:15",
+      "SK": "17:20",
+      "SLO": "17:27",
+      "PWS": "17:36",
+      "GW": "17:42",
+      "DL": "17:49",
+      "CE": "17:58",
+      "KT": "18:17",
+      "SWT": "18:23",
+      "BBN": "18:30",
+      "MGW": "18:36",
+      "LPN": "18:42",
+      "YK": "18:47"
+    }
+  },
+  {
+    "id": "KA 726 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "17:58",
+      "SK": "18:06",
+      "SLO": "18:13",
+      "PWS": "18:22",
+      "GW": "18:28",
+      "DL": "18:35",
+      "CE": "18:44",
+      "KT": "18:51",
+      "SWT": "18:58",
+      "BBN": "19:05",
+      "MGW": "19:11",
+      "LPN": "19:16",
+      "YK": "19:22"
+    }
+  },
+  {
+    "id": "KA 718 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "19:08",
+      "SK": "19:13",
+      "SLO": "19:20",
+      "PWS": "19:29",
+      "GW": "19:36",
+      "DL": "19:43",
+      "CE": "19:52",
+      "KT": "19:59",
+      "SWT": "20:06",
+      "BBN": "20:13",
+      "MGW": "20:19",
+      "LPN": "20:24",
+      "YK": "20:30"
+    }
+  },
+  {
+    "id": "KA 736 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "20:33",
+      "SK": "20:38",
+      "SLO": "20:46",
+      "PWS": "20:55",
+      "GW": "21:01",
+      "DL": "21:08",
+      "CE": "21:17",
+      "KT": "21:24",
+      "SWT": "21:31",
+      "BBN": "21:38",
+      "MGW": "21:45",
+      "LPN": "21:50",
+      "YK": "21:56"
+    }
+  },
+  {
+    "id": "KA 728 Commuter Line Yogyakarta",
+    "name": "Commuter Line Yogyakarta",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "PL": "22:55",
+      "SK": "23:00",
+      "SLO": "23:07",
+      "PWS": "23:16",
+      "GW": "23:22",
+      "DL": "23:29",
+      "CE": "23:38",
+      "KT": "23:45",
+      "SWT": "00:04",
+      "BBN": "00:11",
+      "MGW": "00:17",
+      "LPN": "00:22",
+      "YK": "00:28"
+    }
+  },
+  {
+    "id": "KA 515 Prambanan Ekspres",
+    "name": "Prambanan Ekspres",
+    "line": "LOKAL",
+    "destination": "Kutoarjo",
+    "schedule": {
+      "YK": "06:40",
+      "WT": "07:07",
+      "WJ": "07:20",
+      "JN": "07:30",
+      "KTA": "07:42"
+    }
+  },
+  {
+    "id": "KA 517 Prambanan Ekspres",
+    "name": "Prambanan Ekspres",
+    "line": "LOKAL",
+    "destination": "Kutoarjo",
+    "schedule": {
+      "YK": "10:16",
+      "WT": "10:42",
+      "WJ": "11:09",
+      "JN": "11:19",
+      "KTA": "11:31"
+    }
+  },
+  {
+    "id": "KA 519 Prambanan Ekspres",
+    "name": "Prambanan Ekspres",
+    "line": "LOKAL",
+    "destination": "Kutoarjo",
+    "schedule": {
+      "YK": "15:00",
+      "WT": "15:25",
+      "WJ": "15:38",
+      "JN": "15:48",
+      "KTA": "16:00"
+    }
+  },
+  {
+    "id": "KA 523 Prambanan Ekspres",
+    "name": "Prambanan Ekspres",
+    "line": "LOKAL",
+    "destination": "Kutoarjo",
+    "schedule": {
+      "YK": "16:55",
+      "WT": "17:23",
+      "WJ": "17:36",
+      "JN": "17:46",
+      "KTA": "17:58"
+    }
+  },
+  {
+    "id": "KA 516 Prambanan Ekspres",
+    "name": "Prambanan Ekspres",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "KTA": "08:30",
+      "JN": "08:43",
+      "WJ": "08:52",
+      "WT": "09:05",
+      "YK": "09:30"
+    }
+  },
+  {
+    "id": "KA 518 Prambanan Ekspres",
+    "name": "Prambanan Ekspres",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "KTA": "13:15",
+      "JN": "13:28",
+      "WJ": "13:37",
+      "WT": "13:50",
+      "YK": "14:15"
+    }
+  },
+  {
+    "id": "KA 520 Prambanan Ekspres",
+    "name": "Prambanan Ekspres",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "KTA": "17:04",
+      "JN": "17:17",
+      "WJ": "17:26",
+      "WT": "17:40",
+      "YK": "18:05"
+    }
+  },
+  {
+    "id": "KA 524 Prambanan Ekspres",
+    "name": "Prambanan Ekspres",
+    "line": "LOKAL",
+    "destination": "Yogyakarta",
+    "schedule": {
+      "KTA": "18:56",
+      "JN": "19:09",
+      "WJ": "19:18",
+      "WT": "19:31",
+      "YK": "19:56"
+    }
+  },
+  {
+    "id": "KA 372 Commuter Line Walahar",
+    "name": "Commuter Line Walahar",
+    "line": "LOKAL",
+    "destination": "Purwakarta",
+    "schedule": {
+      "CKR": "06:14",
+      "LMB": "06:27",
+      "KDH": "06:37",
+      "KW": "06:45",
+      "KLI": "07:01",
+      "KOS": "07:15",
+      "DWN": "07:23",
+      "CKP": "07:30",
+      "CBR": "07:40",
+      "PWK": "07:51"
+    }
+  },
+  {
+    "id": "KA 374 Commuter Line Walahar",
+    "name": "Commuter Line Walahar",
+    "line": "LOKAL",
+    "destination": "Purwakarta",
+    "schedule": {
+      "CKR": "08:05",
+      "LMB": "08:11",
+      "KDH": "08:33",
+      "KW": "08:41",
+      "KLI": "08:49",
+      "KOS": "09:02",
+      "DWN": "09:10",
+      "CKP": "09:17",
+      "CBR": "09:28",
+      "PWK": "09:40"
+    }
+  },
+  {
+    "id": "KA 376 Commuter Line Walahar",
+    "name": "Commuter Line Walahar",
+    "line": "LOKAL",
+    "destination": "Purwakarta",
+    "schedule": {
+      "CKR": "11:03",
+      "LMB": "11:16",
+      "KDH": "11:32",
+      "KW": "11:40",
+      "KLI": "11:54",
+      "KOS": "12:16",
+      "DWN": "12:24",
+      "CKP": "12:31",
+      "CBR": "12:42",
+      "PWK": "12:54"
+    }
+  },
+  {
+    "id": "KA 378 Commuter Line Walahar",
+    "name": "Commuter Line Walahar",
+    "line": "LOKAL",
+    "destination": "Purwakarta",
+    "schedule": {
+      "CKR": "13:25",
+      "LMB": "13:31",
+      "KDH": "13:41",
+      "KW": "13:57",
+      "KLI": "14:06",
+      "KOS": "14:13",
+      "DWN": "14:21",
+      "CKP": "14:30",
+      "CBR": "14:41",
+      "PWK": "14:53"
+    }
+  },
+  {
+    "id": "KA 382 Commuter Line Jatiluhur",
+    "name": "Commuter Line Jatiluhur",
+    "line": "LOKAL",
+    "destination": "Cikampek",
+    "schedule": {
+      "CKR": "15:34",
+      "LMB": "15:40",
+      "KDH": "15:50",
+      "KW": "15:58",
+      "KLI": "16:06",
+      "KOS": "16:12",
+      "DWN": "16:20",
+      "CKP": "16:25"
+    }
+  },
+  {
+    "id": "KA 380 Commuter Line Walahar",
+    "name": "Commuter Line Walahar",
+    "line": "LOKAL",
+    "destination": "Purwakarta",
+    "schedule": {
+      "CKR": "18:50",
+      "LMB": "18:56",
+      "KDH": "19:06",
+      "KW": "19:15",
+      "KLI": "19:23",
+      "KOS": "19:39",
+      "DWN": "19:47",
+      "CKP": "19:54",
+      "CBR": "20:05",
+      "PWK": "20:17"
+    }
+  },
+  {
+    "id": "KA 384 Commuter Line Jatiluhur",
+    "name": "Commuter Line Jatiluhur",
+    "line": "LOKAL",
+    "destination": "Cikampek",
+    "schedule": {
+      "CKR": "21:05",
+      "LMB": "21:18",
+      "KDH": "21:34",
+      "KW": "21:49",
+      "KLI": "21:57",
+      "KOS": "22:20",
+      "DWN": "22:28",
+      "CKP": "22:33"
+    }
+  },
+  {
+    "id": "KA 371 Commuter Line Walahar",
+    "name": "Commuter Line Walahar",
+    "line": "LOKAL",
+    "destination": "Cikarang",
+    "schedule": {
+      "PWK": "05:00",
+      "CBR": "05:13",
+      "CKP": "05:25",
+      "DWN": "05:31",
+      "KOS": "05:39",
+      "KLI": "05:54",
+      "KW": "06:02",
+      "KDH": "06:10",
+      "LMB": "06:20",
+      "CKR": "06:25"
+    }
+  },
+  {
+    "id": "KA 373 Commuter Line Walahar",
+    "name": "Commuter Line Walahar",
+    "line": "LOKAL",
+    "destination": "Cikarang",
+    "schedule": {
+      "PWK": "09:05",
+      "CBR": "09:18",
+      "CKP": "09:29",
+      "DWN": "09:35",
+      "KOS": "09:43",
+      "KLI": "09:57",
+      "KW": "10:06",
+      "KDH": "10:14",
+      "LMB": "10:24",
+      "CKR": "10:29"
+    }
+  },
+  {
+    "id": "KA 377 Commuter Line Walahar",
+    "name": "Commuter Line Walahar",
+    "line": "LOKAL",
+    "destination": "Cikarang",
+    "schedule": {
+      "PWK": "13:15",
+      "CBR": "13:30",
+      "CKP": "13:43",
+      "DWN": "13:49",
+      "KOS": "14:14",
+      "KLI": "14:20",
+      "KW": "14:28",
+      "KDH": "14:54",
+      "LMB": "15:04",
+      "CKR": "15:09"
+    }
+  },
+  {
+    "id": "KA 383 Commuter Line Jatiluhur",
+    "name": "Commuter Line Jatiluhur",
+    "line": "LOKAL",
+    "destination": "Cikarang",
+    "schedule": {
+      "CKP": "16:54",
+      "DWN": "17:00",
+      "KOS": "17:16",
+      "KLI": "17:30",
+      "KW": "17:44",
+      "KDH": "18:02",
+      "LMB": "18:12",
+      "CKR": "18:17"
+    }
+  },
+  {
+    "id": "KA 379 Commuter Line Walahar",
+    "name": "Commuter Line Walahar",
+    "line": "LOKAL",
+    "destination": "Cikarang",
+    "schedule": {
+      "PWK": "18:00",
+      "CBR": "18:13",
+      "CKP": "18:31",
+      "DWN": "18:37",
+      "KOS": "19:01",
+      "KLI": "19:08",
+      "KW": "19:23",
+      "KDH": "19:31",
+      "LMB": "19:41",
+      "CKR": "19:46"
+    }
+  },
+  {
+    "id": "KA 414 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "03:55",
+      "CMI": "04:06",
+      "CMD": "04:14",
+      "CIR": "04:25",
+      "BD": "04:34",
+      "CTH": "04:39",
+      "KAC": "04:48",
+      "GDB": "04:58",
+      "CMK": "05:03",
+      "RCK": "05:12",
+      "HRP": "05:19",
+      "CCL": "05:27"
+    }
+  },
+  {
+    "id": "KA 396 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "04:40",
+      "GK": "04:45",
+      "CMI": "04:53",
+      "CMD": "05:01",
+      "CIR": "05:12",
+      "BD": "05:20",
+      "CTH": "05:25",
+      "KAC": "05:34",
+      "GDB": "05:44",
+      "CMK": "05:49",
+      "RCK": "05:59",
+      "HRP": "06:06",
+      "CCL": "06:14"
+    }
+  },
+  {
+    "id": "KA 406 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "06:46",
+      "GK": "06:51",
+      "CMI": "06:59",
+      "CMD": "07:06",
+      "CIR": "07:17",
+      "BD": "07:26",
+      "CTH": "07:31",
+      "KAC": "07:40",
+      "GDB": "07:50",
+      "CMK": "07:55",
+      "RCK": "08:14",
+      "HRP": "08:21",
+      "CCL": "08:28"
+    }
+  },
+  {
+    "id": "KA 416 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "07:46",
+      "GK": "07:51",
+      "CMI": "07:59",
+      "CMD": "08:06",
+      "CIR": "08:17",
+      "BD": "08:25",
+      "CTH": "08:30",
+      "KAC": "08:39",
+      "GDB": "08:49",
+      "CMK": "08:54",
+      "RCK": "09:03",
+      "HRP": "09:10",
+      "CCL": "09:16"
+    }
+  },
+  {
+    "id": "KA 424 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "08:16",
+      "GK": "08:21",
+      "CMI": "08:29",
+      "CMD": "08:42",
+      "CIR": "08:52",
+      "BD": "09:03",
+      "CTH": "09:08",
+      "KAC": "09:18",
+      "GDB": "09:39",
+      "CMK": "09:44",
+      "RCK": "09:53",
+      "HRP": "10:00",
+      "CCL": "10:06"
+    }
+  },
+  {
+    "id": "KA 398 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "08:53",
+      "GK": "08:58",
+      "CMI": "09:05",
+      "CMD": "09:12",
+      "CIR": "09:25",
+      "BD": "09:39",
+      "CTH": "09:44",
+      "KAC": "09:53",
+      "GDB": "10:03",
+      "CMK": "10:08",
+      "RCK": "10:18",
+      "HRP": "10:25",
+      "CCL": "10:33"
+    }
+  },
+  {
+    "id": "KA 390 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "09:50",
+      "GK": "09:55",
+      "CMI": "10:03",
+      "CMD": "10:11",
+      "CIR": "10:22",
+      "BD": "10:33",
+      "CTH": "10:38",
+      "KAC": "10:50",
+      "GDB": "11:00",
+      "CMK": "11:05",
+      "RCK": "11:14",
+      "HRP": "11:21",
+      "CCL": "11:29"
+    }
+  },
+  {
+    "id": "KA 408 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "10:46",
+      "GK": "10:51",
+      "CMI": "10:59",
+      "CMD": "11:07",
+      "CIR": "11:20",
+      "BD": "11:30",
+      "CTH": "11:35",
+      "KAC": "11:47",
+      "GDB": "11:57",
+      "CMK": "12:02",
+      "RCK": "12:11",
+      "HRP": "12:18",
+      "CCL": "12:25"
+    }
+  },
+  {
+    "id": "KA 418 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "11:54",
+      "GK": "11:59",
+      "CMI": "12:07",
+      "CMD": "12:14",
+      "CIR": "12:27",
+      "BD": "12:35",
+      "CTH": "12:40",
+      "KAC": "12:50",
+      "GDB": "13:00",
+      "CMK": "13:05",
+      "RCK": "13:15",
+      "HRP": "13:22",
+      "CCL": "13:30"
+    }
+  },
+  {
+    "id": "KA 426 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "12:24",
+      "GK": "12:29",
+      "CMI": "12:37",
+      "CMD": "12:44",
+      "CIR": "12:55",
+      "BD": "13:04",
+      "CTH": "13:09",
+      "KAC": "13:18",
+      "GDB": "13:28",
+      "CMK": "13:33",
+      "RCK": "13:43",
+      "HRP": "13:50",
+      "CCL": "13:58"
+    }
+  },
+  {
+    "id": "KA 400 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "13:23",
+      "GK": "13:28",
+      "CMI": "13:35",
+      "CMD": "13:42",
+      "CIR": "13:53",
+      "BD": "14:02",
+      "CTH": "14:07",
+      "KAC": "14:17",
+      "GDB": "14:27",
+      "CMK": "14:32",
+      "RCK": "14:42",
+      "HRP": "14:49",
+      "CCL": "14:57"
+    }
+  },
+  {
+    "id": "KA 392 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "14:16",
+      "GK": "14:21",
+      "CMI": "14:29",
+      "CMD": "14:36",
+      "CIR": "14:47",
+      "BD": "14:57",
+      "CTH": "15:02",
+      "KAC": "15:11",
+      "GDB": "15:21",
+      "CMK": "15:26",
+      "RCK": "15:35",
+      "HRP": "15:42",
+      "CCL": "15:50"
+    }
+  },
+  {
+    "id": "KA 410 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "14:46",
+      "GK": "14:51",
+      "CMI": "14:59",
+      "CMD": "15:06",
+      "CIR": "15:16",
+      "BD": "15:27",
+      "CTH": "15:32",
+      "KAC": "15:41",
+      "GDB": "15:51",
+      "CMK": "15:56",
+      "RCK": "16:19",
+      "HRP": "16:26",
+      "CCL": "16:34"
+    }
+  },
+  {
+    "id": "KA 420 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "16:16",
+      "GK": "16:21",
+      "CMI": "16:29",
+      "CMD": "16:36",
+      "CIR": "16:50",
+      "BD": "17:05",
+      "CTH": "17:10",
+      "KAC": "17:19",
+      "GDB": "17:29",
+      "CMK": "17:34",
+      "RCK": "17:43",
+      "HRP": "17:50",
+      "CCL": "17:58"
+    }
+  },
+  {
+    "id": "KA 428 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "16:46",
+      "GK": "16:51",
+      "CMI": "16:59",
+      "CMD": "17:07",
+      "CIR": "17:19",
+      "BD": "17:33",
+      "CTH": "17:38",
+      "KAC": "17:58",
+      "GDB": "18:07",
+      "CMK": "18:12",
+      "RCK": "18:21",
+      "HRP": "18:28",
+      "CCL": "18:34"
+    }
+  },
+  {
+    "id": "KA 402 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "17:20",
+      "GK": "17:25",
+      "CMI": "17:33",
+      "CMD": "17:40",
+      "CIR": "17:51",
+      "BD": "18:03",
+      "CTH": "18:08",
+      "KAC": "18:17",
+      "GDB": "18:38",
+      "CMK": "18:43",
+      "RCK": "19:06",
+      "HRP": "19:13",
+      "CCL": "19:20"
+    }
+  },
+  {
+    "id": "KA 394 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "18:16",
+      "GK": "18:21",
+      "CMI": "18:29",
+      "CMD": "18:37",
+      "CIR": "18:48",
+      "BD": "19:10",
+      "CTH": "19:15",
+      "KAC": "19:26",
+      "GDB": "19:36",
+      "CMK": "19:41",
+      "RCK": "19:50",
+      "HRP": "19:57",
+      "CCL": "20:05"
+    }
+  },
+  {
+    "id": "KA 422 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "20:46",
+      "GK": "20:51",
+      "CMI": "20:59",
+      "CMD": "21:07",
+      "CIR": "21:17",
+      "BD": "21:25",
+      "CTH": "21:30",
+      "KAC": "21:39",
+      "GDB": "21:49",
+      "CMK": "21:54",
+      "RCK": "22:02",
+      "HRP": "22:09",
+      "CCL": "22:16"
+    }
+  },
+  {
+    "id": "KA 430 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Cicalengka",
+    "schedule": {
+      "PDL": "21:23",
+      "GK": "21:28",
+      "CMI": "21:36",
+      "CMD": "21:44",
+      "CIR": "21:55",
+      "BD": "22:05",
+      "CTH": "22:10",
+      "KAC": "22:24",
+      "GDB": "22:33",
+      "CMK": "22:38",
+      "RCK": "22:47",
+      "HRP": "22:54",
+      "CCL": "23:00"
+    }
+  },
+  {
+    "id": "KA 405 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "04:35",
+      "HRP": "04:41",
+      "RCK": "05:00",
+      "CMK": "05:06",
+      "GDB": "05:14",
+      "KAC": "05:24",
+      "CTH": "05:29",
+      "BD": "05:42",
+      "CIR": "05:53",
+      "CMD": "06:05",
+      "CMI": "06:13",
+      "GK": "06:18",
+      "PDL": "06:24"
+    }
+  },
+  {
+    "id": "KA 415 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "05:50",
+      "HRP": "05:56",
+      "RCK": "06:07",
+      "CMK": "06:13",
+      "GDB": "06:21",
+      "KAC": "06:32",
+      "CTH": "06:37",
+      "BD": "06:47",
+      "CIR": "06:55",
+      "CMD": "07:07",
+      "CMI": "07:14",
+      "GK": "07:19",
+      "PDL": "07:25"
+    }
+  },
+  {
+    "id": "KA 397 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "06:35",
+      "HRP": "06:41",
+      "RCK": "06:52",
+      "CMK": "06:58",
+      "GDB": "07:06",
+      "KAC": "07:16",
+      "CTH": "07:21",
+      "BD": "07:30",
+      "CIR": "07:38",
+      "CMD": "07:58",
+      "CMI": "08:09",
+      "GK": "08:14",
+      "PDL": "08:20"
+    }
+  },
+  {
+    "id": "KA 407 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "08:50",
+      "HRP": "08:56",
+      "RCK": "09:08",
+      "CMK": "09:14",
+      "GDB": "09:22",
+      "KAC": "09:32",
+      "CTH": "09:37",
+      "BD": "09:45",
+      "CIR": "09:53",
+      "CMD": "10:03",
+      "CMI": "10:10",
+      "GK": "10:15",
+      "PDL": "10:21"
+    }
+  },
+  {
+    "id": "KA 417 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "09:50",
+      "HRP": "09:56",
+      "RCK": "10:07",
+      "CMK": "10:13",
+      "GDB": "10:21",
+      "KAC": "10:31",
+      "CTH": "10:36",
+      "BD": "10:45",
+      "CIR": "10:53",
+      "CMD": "11:04",
+      "CMI": "11:12",
+      "GK": "11:17",
+      "PDL": "11:23"
+    }
+  },
+  {
+    "id": "KA 425 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "10:27",
+      "HRP": "10:33",
+      "RCK": "10:44",
+      "CMK": "10:50",
+      "GDB": "10:58",
+      "KAC": "11:08",
+      "CTH": "11:13",
+      "BD": "11:22",
+      "CIR": "11:30",
+      "CMD": "11:41",
+      "CMI": "11:48",
+      "GK": "11:53",
+      "PDL": "11:59"
+    }
+  },
+  {
+    "id": "KA 399 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "11:10",
+      "HRP": "11:16",
+      "RCK": "11:27",
+      "CMK": "11:34",
+      "GDB": "11:41",
+      "KAC": "11:51",
+      "CTH": "11:56",
+      "BD": "12:11",
+      "CIR": "12:25",
+      "CMD": "12:36",
+      "CMI": "12:44",
+      "GK": "12:49",
+      "PDL": "12:55"
+    }
+  },
+  {
+    "id": "KA 391 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "11:55",
+      "HRP": "12:01",
+      "RCK": "12:12",
+      "CMK": "12:18",
+      "GDB": "12:26",
+      "KAC": "12:36",
+      "CTH": "12:41",
+      "BD": "12:52",
+      "CIR": "13:00",
+      "CMD": "13:11",
+      "CMI": "13:18",
+      "GK": "13:23",
+      "PDL": "13:29"
+    }
+  },
+  {
+    "id": "KA 409 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "12:55",
+      "HRP": "13:01",
+      "RCK": "13:11",
+      "CMK": "13:17",
+      "GDB": "13:25",
+      "KAC": "13:35",
+      "CTH": "13:40",
+      "BD": "13:49",
+      "CIR": "13:57",
+      "CMD": "14:08",
+      "CMI": "14:16",
+      "GK": "14:21",
+      "PDL": "14:26"
+    }
+  },
+  {
+    "id": "KA 419 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "14:06",
+      "HRP": "14:12",
+      "RCK": "14:23",
+      "CMK": "14:29",
+      "GDB": "14:37",
+      "KAC": "14:51",
+      "CTH": "14:56",
+      "BD": "15:12",
+      "CIR": "15:23",
+      "CMD": "15:34",
+      "CMI": "15:41",
+      "GK": "15:46",
+      "PDL": "15:51"
+    }
+  },
+  {
+    "id": "KA 427 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "14:50",
+      "HRP": "14:56",
+      "RCK": "15:07",
+      "CMK": "15:13",
+      "GDB": "15:22",
+      "KAC": "15:32",
+      "CTH": "15:37",
+      "BD": "15:48",
+      "CIR": "15:56",
+      "CMD": "16:07",
+      "CMI": "16:15",
+      "GK": "16:20",
+      "PDL": "16:26"
+    }
+  },
+  {
+    "id": "KA 401 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "15:15",
+      "HRP": "15:21",
+      "RCK": "15:32",
+      "CMK": "15:38",
+      "GDB": "15:48",
+      "KAC": "15:58",
+      "CTH": "16:03",
+      "BD": "16:15",
+      "CIR": "16:26",
+      "CMD": "16:37",
+      "CMI": "16:45",
+      "GK": "16:50",
+      "PDL": "16:56"
+    }
+  },
+  {
+    "id": "KA 393 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "16:13",
+      "HRP": "16:19",
+      "RCK": "16:30",
+      "CMK": "16:37",
+      "GDB": "16:44",
+      "KAC": "16:56",
+      "CTH": "17:01",
+      "BD": "17:17",
+      "CIR": "17:25",
+      "CMD": "17:36",
+      "CMI": "17:44",
+      "GK": "17:49",
+      "PDL": "17:55"
+    }
+  },
+  {
+    "id": "KA 411 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "17:05",
+      "HRP": "17:11",
+      "RCK": "17:33",
+      "CMK": "17:39",
+      "GDB": "17:46",
+      "KAC": "17:56",
+      "CTH": "18:01",
+      "BD": "18:14",
+      "CIR": "18:23",
+      "CMD": "18:34",
+      "CMI": "18:42",
+      "GK": "18:47",
+      "PDL": "18:53"
+    }
+  },
+  {
+    "id": "KA 421 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "18:25",
+      "HRP": "18:31",
+      "RCK": "18:41",
+      "CMK": "18:47",
+      "GDB": "18:55",
+      "KAC": "19:04",
+      "CTH": "19:09",
+      "BD": "19:19",
+      "CIR": "19:27",
+      "CMD": "19:38",
+      "CMI": "19:46",
+      "GK": "19:51",
+      "PDL": "19:57"
+    }
+  },
+  {
+    "id": "KA 429 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "19:15",
+      "HRP": "19:21",
+      "RCK": "19:32",
+      "CMK": "19:39",
+      "GDB": "19:47",
+      "KAC": "19:58",
+      "CTH": "20:04",
+      "BD": "20:17",
+      "CIR": "20:26",
+      "CMD": "20:37",
+      "CMI": "20:45",
+      "GK": "20:50",
+      "PDL": "20:56"
+    }
+  },
+  {
+    "id": "KA 395 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "21:15",
+      "HRP": "21:21",
+      "RCK": "21:32",
+      "CMK": "21:38",
+      "GDB": "21:46",
+      "KAC": "21:57",
+      "CTH": "22:02",
+      "BD": "22:15",
+      "CIR": "22:24",
+      "CMD": "22:35",
+      "CMI": "22:43",
+      "PDL": "22:54"
+    }
+  },
+  {
+    "id": "KA 431 Commuter Line Bandung Raya",
+    "name": "Commuter Line Bandung Raya",
+    "line": "LOKAL",
+    "destination": "Padalarang",
+    "schedule": {
+      "CCL": "22:36",
+      "HRP": "22:42",
+      "RCK": "22:50",
+      "CMK": "22:57",
+      "GDB": "23:03",
+      "KAC": "23:12",
+      "CTH": "23:17",
+      "BD": "23:26",
+      "CIR": "23:34",
+      "CMD": "23:44",
+      "CMI": "23:51",
+      "PDL": "23:59"
     }
   }
 ]
