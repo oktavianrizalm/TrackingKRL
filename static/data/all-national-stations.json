@@ -8043,27 +8043,36 @@
     "id": "JTK",
     "code": "JTK",
     "name": "Jatake",
-    "lat": -6.3324,
-    "lng": 106.5975,
-    "type": "KRL",
-    "island": "Jawa"
+    "type": "KAI",
+    "island": "Jawa",
+    "coords": [
+      -6.3324,
+      106.5975
+    ],
+    "network": "KAI Commuter"
   },
   {
     "id": "THI",
     "code": "THI",
     "name": "Tanah Tinggi",
-    "lat": -6.1754,
-    "lng": 106.6476,
-    "type": "KRL",
-    "island": "Jawa"
+    "type": "KAI",
+    "island": "Jawa",
+    "coords": [
+      -6.1754,
+      106.6476
+    ],
+    "network": "KAI Commuter"
   },
   {
     "id": "TOJB",
     "code": "TOJB",
     "name": "Tonjong Baru",
-    "lat": -6.0407,
-    "lng": 106.1031,
     "type": "LOKAL",
-    "island": "Jawa"
+    "island": "Jawa",
+    "coords": [
+      -6.0407,
+      106.1031
+    ],
+    "network": "KAI Commuter"
   }
 ]
